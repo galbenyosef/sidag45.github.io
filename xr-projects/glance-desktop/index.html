@@ -283,6 +283,8 @@ body{background:var(--desk);color:var(--glass-fg);overflow:hidden}
 .sbar{position:relative;height:14px;border-radius:7px;background:var(--win-side);box-shadow:inset 0 0 0 1px var(--line)}
 .sbar .st{position:absolute;top:2px;bottom:2px;width:2px;margin-left:-1px;background:var(--glass-muted);opacity:.6}
 .sbar .sn{position:absolute;top:50%;width:10px;height:10px;margin:-5px 0 0 -5px;border-radius:50%;background:#ff3b30;box-shadow:0 0 0 2px #fff}
+.tsel{display:flex;flex-direction:column;gap:5px;font-size:12px;font-weight:600}
+.tsel select{font:inherit;font-weight:500;font-size:12px;padding:6px 8px;border-radius:8px;border:0;background:var(--win-bg);color:var(--win-fg);box-shadow:inset 0 0 0 1px var(--line)}
 .tread{margin:0;display:grid;grid-template-columns:auto 1fr;gap:3px 10px;font-size:11px}
 .tread dt{color:var(--glass-muted)}.tread dd{margin:0;text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
 #tunetab{position:absolute;left:0;top:50%;transform:translateY(-50%) rotate(180deg);writing-mode:vertical-rl;z-index:46;border:0;font:600 12px var(--font);
@@ -452,6 +454,15 @@ body{background:var(--desk);color:var(--glass-fg);overflow:hidden}
       <dl class="tread" id="tread"><dt>Pointer</dt><dd id="r_ptr">–</dd><dt>Head turn</dt><dd id="r_yaw">–</dd><dt>Head tilt</dt><dd id="r_pitch">–</dd><dt>Eyes open</dt><dd id="r_open">–</dd></dl>
     </section>
 
+    <section class="tsec-block"><h3>Gaze model</h3>
+      <label class="tsel" for="nnsel"><span>Neural gaze model</span><select id="nnsel">
+        <option value="mobile">MobileGaze · fast · 5 MB</option>
+        <option value="l2cs">L2CS-Net ResNet-50 · 95 MB</option>
+        <option value="off">Off · eye landmarks only</option></select></label>
+      <dl class="tread"><dt>Status</dt><dd id="nn_stat">Off</dd><dt>Speed</dt><dd id="nn_fps">–</dd><dt>Gaze angle (across, up)</dt><dd id="nn_ang">–</dd><dt>Pointer uses</dt><dd id="nn_use">–</dd></dl>
+      <p class="tnote" id="nn_note">A neural network reads your whole face and eyes and estimates where you look. Calibration then maps that to the screen, and keeps it only if it beats eye landmarks alone. Recalibrate after switching models.</p>
+    </section>
+
     <section class="tsec-block"><h3>Across (x axis)</h3>
       <div class="tc"><label for="reachx">Sensitivity</label><output id="reachxout"></output><input type="range" id="reachx" min="0.5" max="2" step="0.02"></div>
       <div class="tc"><label for="offx">Centre offset</label><output id="offxout"></output><input type="range" id="offx" min="-0.25" max="0.25" step="0.005"></div>
@@ -471,6 +482,7 @@ body{background:var(--desk);color:var(--glass-fg);overflow:hidden}
       <label class="tchk"><input type="checkbox" id="snap"> Pull pointer toward buttons and files</label>
       <div class="tc"><label for="snapr">Pull reach</label><output id="snaprout"></output><input type="range" id="snapr" min="20" max="160" step="5"></div>
       <div class="tc"><label for="snapw">Pull strength</label><output id="snapwout"></output><input type="range" id="snapw" min="0.2" max="1.2" step="0.05"></div>
+      <div class="tc"><label for="well">Gravity well</label><output id="wellout"></output><input type="range" id="well" min="0" max="160" step="10"></div>
       <label class="tchk"><input type="checkbox" id="drift"> Learn drift from my clicks</label>
     </section>
 
@@ -993,7 +1005,7 @@ if(S.gaze&&S.gaze.v!==3){S.gaze=null;S.gazeAff=null;S.calibrated=false}
 
 /* ---- every eye-to-pointer setting, with its default; all live in the Eye control panel ---- */
 const TUNE_DEF={reachX:1,reachY:1,offX:0,offY:0,invX:false,invY:false,
-  smooth:1,speed:.002,dead:0,snap:true,snapR:90,snapW:1,drift:true,blinkT:.55,blinkMin:200,longMs:900,dblMs:1100,sound:true};
+  smooth:1,speed:.002,dead:0,snap:true,snapR:90,snapW:1,wellR:80,drift:true,blinkT:.55,blinkMin:200,longMs:900,dblMs:1100,sound:true};
 for(const k in TUNE_DEF)if(S[k]===undefined)S[k]=TUNE_DEF[k];
 S.gazeOff=S.gazeOff||{x:0,y:0};
 const CLICK_MAX=()=>Math.min(700,S.longMs-150);   // a deliberate blink is up to 0.7 s; the long blink starts at S.longMs
@@ -1004,7 +1016,7 @@ const TUNE={   // id: [setting, label for the value]
   reachx:['reachX',v=>'×'+(+v).toFixed(2)], reachy:['reachY',v=>'×'+(+v).toFixed(2)],
   offx:['offX',pxX], offy:['offY',pxY],
   smooth:['smooth',v=>v<.6?'Very steady':v<1.2?'Balanced':v<2?'Light':'Raw'], speed:['speed',v=>v<.0005?'Off':v<.003?'Some':'Strong'],
-  dead:['dead',v=>+v?v+' px':'Off'], snapr:['snapR',v=>v+' px'], snapw:['snapW',v=>Math.round(v*100)+'%'],
+  dead:['dead',v=>+v?v+' px':'Off'], snapr:['snapR',v=>v+' px'], snapw:['snapW',v=>Math.round(v*100)+'%'], well:['wellR',v=>+v?v+' px':'Off'],
   bthr:['blinkT',firmLabel], bmin:['blinkMin',v=>v+' ms'], longms:['longMs',v=>(v/1000).toFixed(2)+' s'], dblms:['dblMs',v=>(v/1000).toFixed(2)+' s']};
 const CHECKS={invx:'invX',invy:'invY',snap:'snap',drift:'drift',sound:'sound'};
 function syncPanel(){
@@ -1043,7 +1055,7 @@ async function startCamInner(){
         minFaceDetectionConfidence:.5,minFacePresenceConfidence:.5,minTrackingConfidence:.5});
       try{cam.lmk=await V.FaceLandmarker.createFromOptions(fs,opts('GPU'))}catch(e){cam.lmk=await V.FaceLandmarker.createFromOptions(fs,opts('CPU'))}}
     catch(err){stopCam();camStatus('The eye model didn’t load. Check your internet connection and try again.');return}}
-  cam.on=true;$('#camtoggle').textContent='Stop camera';camStatus(S.gaze?'Look at the screen':'Calibrate to start');
+  cam.on=true;$('#camtoggle').textContent='Stop camera';camStatus(S.gaze?'Look at the screen':'Calibrate to start');nnLoad();
   cam.x=innerWidth/2;cam.y=innerHeight/2;cur.hidden=!S.gaze;placeCursor();requestAnimationFrame(camLoop)}
 function stopCam(){cam.on=false;if(cam.stream)cam.stream.getTracks().forEach(t=>t.stop());cam.stream=null;vid.srcObject=null;
   cam.held=false;endPinch(true);cur.hidden=true;cur2.hidden=true;showChip('');camEl.classList.remove('live');$('#camtoggle').textContent='Use camera';camStatus('Camera off');cx.clearRect(0,0,cv.width,cv.height)}
@@ -1057,10 +1069,82 @@ function camLoop(){if(!cam.on)return;
     const sc=n=>{const c=cats.find(c=>c.categoryName===n);return c?c.score:0};
     const bL=sc('eyeBlinkLeft'),bR=sc('eyeBlinkRight');
     drawEyes(L,bL>S.blinkT&&bR>S.blinkT);
-    if(L&&L.length>=478){cam.lastSeen=performance.now();cur.classList.remove('lost');onFace(L,bL,bR,MX&&MX.data)}
+    if(L&&L.length>=478){cam.lastSeen=performance.now();cur.classList.remove('lost');if(Math.max(bL,bR)<.45)nnTick(L);onFace(L,bL,bR,MX&&MX.data)}
     else if(performance.now()-cam.lastSeen>400){cur.classList.add('lost');camStatus('I can’t see your face. Face the camera.');
       if(cam.held&&performance.now()-cam.lastSeen>4000){cam.held=false;endPinch(true);showChip('')}}}
   requestAnimationFrame(camLoop)}
+/* ---------- Neural gaze model (appearance-based, runs in the browser with ONNX Runtime Web) ----------
+   The network looks at a crop of the whole face and outputs a gaze direction (yaw = across, pitch = up and down).
+   Unlike iris landmarks, it reads the eyes' appearance, which carries far more up-and-down information.
+   Both models were trained on Gaze360 with 90 bins of 4°; the angle is the softmax-weighted bin centre. */
+const ORT_URL='https://cdn.jsdelivr.net/npm/onnxruntime-web@1.20.1/dist/';
+const NN_MODELS={
+  mobile:{file:'models/mobilegaze-mobileone-s0.onnx',name:'MobileGaze (MobileOne-S0)',mb:5},
+  l2cs:{file:'models/l2cs-resnet50-gaze360.onnx',name:'L2CS-Net (ResNet-50)',mb:95}};
+const NN_IN=448,NN_BINS=90,NN_W=4,NN_OFF=180,NN_FRESH=500;
+const nn={key:null,sess:null,ort:null,ep:'',busy:false,state:'off',msg:'',yaw:NaN,pitch:NaN,t:0,dt:0,fps:0,lastRun:0,
+  cv:null,cx:null,buf:null};
+if(!S.nn)S.nn='mobile';
+function nnSet(state,msg){nn.state=state;nn.msg=msg;const e=$('#nn_stat');if(e)e.textContent=msg}
+async function nnFetch(url,label){
+  // the model is cached in the browser after the first download
+  let cache=null;try{cache=await caches.open('glance-gaze-models');const hit=await cache.match(url);if(hit)return await hit.arrayBuffer()}catch(e){cache=null}
+  const res=await fetch(url);if(!res.ok)throw new Error(`couldn’t download ${url} (${res.status})`);
+  const total=+res.headers.get('content-length')||0,rd=res.body&&res.body.getReader();let buf;
+  if(rd&&total){const parts=[];let got=0;for(;;){const {done,value}=await rd.read();if(done)break;parts.push(value);got+=value.length;
+      nnSet('loading',`Downloading ${label}… ${Math.round(got/total*100)}%`)}
+    buf=new Uint8Array(got);let o=0;parts.forEach(p=>{buf.set(p,o);o+=p.length});buf=buf.buffer}
+  else buf=await res.arrayBuffer();
+  try{if(cache)await cache.put(url,new Response(buf.slice(0),{headers:{'content-type':'application/octet-stream'}}))}catch(e){}
+  return buf}
+async function nnLoad(){const key=S.nn;
+  if(key==='off'||!NN_MODELS[key]){nn.key=null;nn.sess=null;nn.yaw=nn.pitch=NaN;nnSet('off','Off');nnPanel();return}
+  if(nn.key===key&&(nn.sess||nn.state==='loading'))return;
+  const M=NN_MODELS[key];nn.key=key;nn.sess=null;nn.yaw=nn.pitch=NaN;nnSet('loading',`Loading ${M.name}…`);
+  try{
+    if(!nn.ort){nn.ort=await import(ORT_URL+'ort.webgpu.bundle.min.mjs');nn.ort.env.wasm.wasmPaths=ORT_URL}
+    const bytes=await nnFetch(new URL(M.file,location.href).href,M.name);if(nn.key!==key)return;
+    let sess=null,ep='';
+    for(const e of (navigator.gpu?['webgpu','wasm']:['wasm'])){try{sess=await nn.ort.InferenceSession.create(bytes,{executionProviders:[e],graphOptimizationLevel:'all'});ep=e;break}catch(err){console.warn('gaze model:',e,'failed',err)}}
+    if(!sess)throw new Error('no backend could run the model');
+    if(nn.key!==key)return;
+    nn.sess=sess;nn.ep=ep==='webgpu'?'GPU (WebGPU)':'CPU (WebAssembly)';nn.fps=0;nn.dt=0;
+    nnSet('ready',`Running on ${nn.ep}`)}
+  catch(err){console.warn(err);nn.sess=null;
+    nnSet('error',location.protocol==='file:'?'Can’t load models from a file:// page. Open it from localhost.':'Couldn’t load the gaze model: '+((err&&err.message)||err))}
+  nnPanel()}
+// a square crop around the face, from the face landmarks (close to the face boxes the model was trained on)
+function nnCrop(L){const vw=vid.videoWidth,vh=vid.videoHeight;let x0=1,x1=0,y0=1,y1=0;
+  for(let i=0;i<468;i++){const p=L[i];if(p.x<x0)x0=p.x;if(p.x>x1)x1=p.x;if(p.y<y0)y0=p.y;if(p.y>y1)y1=p.y}
+  const w=(x1-x0)*vw,h=(y1-y0)*vh,side=Math.max(w,h)*1.08,cxp=(x0+x1)/2*vw,cyp=(y0+y1)/2*vh;
+  return [cxp-side/2,cyp-side/2,side]}
+async function nnRun(L){if(!nn.sess||nn.busy||!vid.videoWidth)return;nn.busy=true;const t0=performance.now();
+  try{
+    if(!nn.cv){nn.cv=document.createElement('canvas');nn.cv.width=nn.cv.height=NN_IN;nn.cx=nn.cv.getContext('2d',{willReadFrequently:true});nn.buf=new Float32Array(3*NN_IN*NN_IN)}
+    const [sx,sy,side]=nnCrop(L);nn.cx.fillStyle='#000';nn.cx.fillRect(0,0,NN_IN,NN_IN);nn.cx.drawImage(vid,sx,sy,side,side,0,0,NN_IN,NN_IN);
+    const d=nn.cx.getImageData(0,0,NN_IN,NN_IN).data,N=NN_IN*NN_IN,b=nn.buf;
+    for(let i=0,j=0;i<N;i++,j+=4){b[i]=(d[j]/255-.485)/.229;b[N+i]=(d[j+1]/255-.456)/.224;b[2*N+i]=(d[j+2]/255-.406)/.225}
+    const sess=nn.sess,out=await sess.run({[sess.inputNames[0]]:new nn.ort.Tensor('float32',b,[1,3,NN_IN,NN_IN])});
+    if(sess!==nn.sess)return;
+    const dec=l=>{let mx=-1e9;for(const v of l)mx=Math.max(mx,v);let s=0,e=0;for(let k=0;k<l.length;k++){const p=Math.exp(l[k]-mx);s+=p;e+=p*k}return (e/s*NN_W-NN_OFF)*Math.PI/180};
+    const oy=out.yaw||out[sess.outputNames[0]],op=out.pitch||out[sess.outputNames[1]];
+    nn.yaw=dec(oy.data);nn.pitch=dec(op.data);const now=performance.now();
+    nn.dt=nn.dt?nn.dt*.8+(now-t0)*.2:now-t0;if(nn.t)nn.fps=nn.fps?nn.fps*.8+1000/(now-nn.t)*.2:1000/(now-nn.t);nn.t=now}
+  catch(err){console.warn('gaze model run failed',err);nn.yaw=nn.pitch=NaN}
+  finally{nn.busy=false}}
+function nnTick(L){if(nn.sess&&!nn.busy)nnRun(L)}
+// the latest estimate, if it is recent enough to describe the current frame
+function nnNow(){return nn.sess&&performance.now()-nn.t<NN_FRESH?[nn.yaw,nn.pitch]:[NaN,NaN]}
+const usesNN=m=>!!(m&&m.idx&&m.idx.some(j=>j>=8));
+function nnPanel(){const deg=v=>Number.isFinite(v)?(v>=0?'+':'−')+Math.abs(v*57.2958).toFixed(1)+'°':'–';
+  const [y,p]=nnNow();$('#nn_ang').textContent=Number.isFinite(y)?`${deg(y)}, ${deg(p)}`:'–';
+  $('#nn_fps').textContent=nn.sess&&nn.fps?`${Math.round(nn.fps)} per second · ${Math.round(nn.dt)} ms each`:'–';
+  if(nn.sess&&nn.dt>NN_FRESH*.8)$('#nn_fps').textContent+=' · too slow here, try MobileGaze';
+  const m=S.gaze;$('#nn_use').textContent=!m?'Not calibrated':usesNN(m)?(m.nnKey===S.nn&&Number.isFinite(y)?'Gaze model + landmarks':'Landmarks (gaze model not ready)'):'Eye landmarks only';
+  const sel=$('#nnsel');if(sel&&sel.value!==S.nn)sel.value=S.nn}
+$('#nnsel').addEventListener('change',e=>{S.nn=e.target.value;save();nnLoad();
+  tnote(S.nn==='off'?'Gaze model off: the pointer uses eye landmarks only.':'Recalibrate to use this gaze model. Until then the pointer uses eye landmarks only.')});
+
 /* camera preview: a mirrored close-up strip of both eyes with the tracked outlines and irises */
 function drawEyes(L,closed){const w=cv.width=Math.round(cv.clientWidth*devicePixelRatio),h=cv.height=Math.round(cv.clientHeight*devicePixelRatio);cx.clearRect(0,0,w,h);
   if(!L||L.length<478)return;const vw=vid.videoWidth||640,vh=vid.videoHeight||480;
@@ -1086,11 +1170,15 @@ function feats(L,M){const vw=vid.videoWidth||640,vh=vid.videoHeight||480,P=i=>[L
   if(M&&M.length>=16){yaw=Math.atan2(M[8],M[10]);pitch=Math.atan2(-M[9],Math.hypot(M[8],M[10]));tx=M[12]/100;ty=M[13]/100;tz=M[14]/100}
   else{const A=P(33),B=P(263),N=P(1),C=[(A[0]+B[0])/2,(A[1]+B[1])/2],iod=Math.hypot(B[0]-A[0],B[1]-A[1])||1;
     yaw=(N[0]-C[0])/iod;pitch=(N[1]-C[1])/iod;tx=C[0]/vw;ty=C[1]/vh;tz=-iod/vw}
-  return [(r[0]+l[0])/2,(r[1]+l[1])/2,ap,yaw,pitch,tx,ty,tz]}
+  // 8, 9: the neural gaze model's angles (NaN until it is loaded and running)
+  const [ny,np]=nnNow();
+  return [(r[0]+l[0])/2,(r[1]+l[1])/2,ap,yaw,pitch,tx,ty,tz,ny,np]}
 const GAZE_V=3;
 // stage 1 works on the standardised features in straight lines (this is where head movement cancels out against eye movement);
 // stage 2 bends that combined gaze estimate, because eye travel flattens out towards both screen edges
-function expand(m,f){return [1,...f.map((v,j)=>(v-m.mu[j])/m.sd[j])]}
+const LM_IDX=[0,1,2,3,4,5,6,7],NN_IDX=[0,1,2,3,4,5,6,7,8,9];
+// m.idx says which features a model uses; older saved models use the first eight
+function expand(m,f){const idx=m.idx||LM_IDX;return [1,...idx.map((j,k)=>(f[j]-m.mu[k])/m.sd[k])]}
 const curve=(u,v)=>[1,u,v,u*u,v*v,u*v,u*u*u,v*v*v];
 function solveLin(A,b){const m=b.length,M=A.map((r,i)=>[...r,b[i]]);
   for(let c=0;c<m;c++){let p=c;for(let r=c+1;r<m;r++)if(Math.abs(M[r][c])>Math.abs(M[p][c]))p=r;const t=M[c];M[c]=M[p];M[p]=t;
@@ -1101,24 +1189,34 @@ function wls(rows,lam,G){const P=rows[0].r.length,A=Array.from({length:P},()=>Ar
   rows.forEach(({r,w,x,y})=>{for(let a=0;a<P;a++){const wa=w*r[a];for(let b=0;b<P;b++)A[a][b]+=wa*r[b];bx[a]+=wa*x;by[a]+=wa*y}});
   for(let a=1;a<P;a++)A[a][a]+=lam*G;return [solveLin(A,bx),solveLin(A,by)]}
 const dot=(r,b)=>r.reduce((t,v,j)=>t+v*b[j],0);
-function fitGaze(samples,lam){const k=samples[0].f.length,n=samples.length,mu=Array(k).fill(0),sd=Array(k).fill(0);
-  samples.forEach(s=>s.f.forEach((v,j)=>mu[j]+=v/n));samples.forEach(s=>s.f.forEach((v,j)=>sd[j]+=(v-mu[j])**2/n));
+function fitGaze(samples,lam,idx=LM_IDX){const k=idx.length,n=samples.length,mu=Array(k).fill(0),sd=Array(k).fill(0);
+  samples.forEach(s=>idx.forEach((j,q)=>mu[q]+=s.f[j]/n));samples.forEach(s=>idx.forEach((j,q)=>sd[q]+=(s.f[j]-mu[q])**2/n));
   for(let j=0;j<k;j++)sd[j]=Math.sqrt(sd[j])||1;
-  const m={mu,sd,v:GAZE_V},cnt={};samples.forEach(s=>cnt[s.g]=(cnt[s.g]||0)+1);const G=Object.keys(cnt).length;
+  const m={mu,sd,v:GAZE_V,idx},cnt={};samples.forEach(s=>cnt[s.g]=(cnt[s.g]||0)+1);const G=Object.keys(cnt).length;
   const rows=samples.map(s=>({r:expand(m,s.f),w:1/cnt[s.g],x:s.x,y:s.y}));
   [m.bx,m.by]=wls(rows,lam,G);
   const rows2=rows.map(o=>({r:curve(dot(o.r,m.bx),dot(o.r,m.by)),w:o.w,x:o.x,y:o.y}));
   [m.cx,m.cy]=wls(rows2,1e-4,G);return m}
 function predict(m,f){const r=expand(m,f),q=curve(dot(r,m.bx),dot(r,m.by));return [dot(q,m.cx),dot(q,m.cy)]}
 // choose how strongly to smooth the fit by leaving each dot out in turn and predicting it from the others
-function fitBest(samples){const dots=[...new Set(samples.filter(s=>s.g!=='h').map(s=>s.g))];let best=null;
+function fitSet(samples,idx){const dots=[...new Set(samples.filter(s=>s.g!=='h').map(s=>s.g))];let best=null;
   for(const lam of [1e-4,1e-3,1e-2,.05,.2]){let se=0;const preds=[];
-    for(const d of dots){const te=samples.filter(s=>s.g===d),m=fitGaze(samples.filter(s=>s.g!==d),lam);
+    for(const d of dots){const te=samples.filter(s=>s.g===d),m=fitGaze(samples.filter(s=>s.g!==d),lam,idx);
       const [x,y]=predict(m,avg(te.map(s=>s.f)));preds.push({g:d,x:te[0].x,y:te[0].y,px:x,py:y});se+=((x-te[0].x)*innerWidth)**2+((y-te[0].y)*innerHeight)**2}
     const e=Math.sqrt(se/dots.length);if(!best||e<best.e)best={lam,e,preds}}
-  const m=fitGaze(samples,best.lam);m.loo=best.e;m.preds=best.preds;return m}
+  const m=fitGaze(samples,best.lam,idx);m.loo=best.e;m.preds=best.preds;return m}
+// fit with eye landmarks alone, and (when the gaze model ran during calibration) with the gaze model's angles added;
+// keep whichever predicts the left-out dots better. The landmark fit stays as a fallback while the model is loading.
+function fitBest(samples){const lm=fitSet(samples,LM_IDX);let m=lm,nnm=null;
+  const withNN=samples.filter(s=>Number.isFinite(s.f[8])&&Number.isFinite(s.f[9]));
+  const dots=new Set(samples.filter(s=>s.g!=='h').map(s=>s.g)),dotsNN=new Set(withNN.filter(s=>s.g!=='h').map(s=>s.g));
+  if(S.nn!=='off'&&dotsNN.size>=Math.max(6,dots.size*.8)&&withNN.length>=samples.length*.6){
+    nnm=fitSet(withNN,NN_IDX);nnm.nnKey=S.nn;
+    if(nnm.loo<lm.loo){m=nnm;const alt={...lm};delete alt.preds;m.alt=alt}}
+  m.looLm=Math.round(lm.loo);m.looNN=nnm?Math.round(nnm.loo):null;m.nnModel=nnm?S.nn:null;return m}
 // the full mapping used at run time: fitted model, the reach check's correction, then your Eye control settings and learned drift
-function gazePoint(f){let [x,y]=predict(S.gaze,f);const a=S.gazeAff;if(a){x=a.ax*x+a.bx;y=a.ay*y+a.by}
+function gazeModel(f){let m=S.gaze;if(usesNN(m)&&(m.nnKey!==S.nn||!Number.isFinite(f[8])||!Number.isFinite(f[9])))m=m.alt||m;return m}
+function gazePoint(f){let [x,y]=predict(gazeModel(f),f);const a=S.gazeAff;if(a){x=a.ax*x+a.bx;y=a.ay*y+a.by}
   if(S.invX)x=1-x;if(S.invY)y=1-y;
   return [.5+(x-.5)*S.reachX+S.offX+S.gazeOff.x,.5+(y-.5)*S.reachY+S.offY+S.gazeOff.y]}
 /* One Euro filter: steady while you fixate, quick when your eyes jump */
@@ -1212,6 +1310,26 @@ function assist(x,y){
     return {x:x+(tx-x)*w,y:y+(ty-y)*w,inside:t.d===0};
   }
   cam.lastTarget=null;return none}
+/* Gravity well: once the pointer settles on a folder, file or button, it stays locked there until your gaze has clearly
+   left: outside the well (S.wellR px beyond the target's edge) for 0.35 s, or far outside it for 0.12 s.
+   While your eyes are closing, nothing can pull it away, so a blink always lands on what you were looking at. */
+function wellPoint(r,x,y){const ccx=r.left+r.width/2,ccy=r.top+r.height/2;
+  return {x:Math.max(ccx-r.width*.15,Math.min(ccx+r.width*.15,x)),y:Math.max(ccy-r.height*.15,Math.min(ccy+r.height*.15,y))}}
+function gravity(x,y,now){
+  const W=+S.wellR,dragging=g&&g.type==='cam'&&g.mode!=='drag';
+  if(cam.well&&(!W||!S.snap||dragging||!cam.well.el.isConnected))cam.well=null;
+  const L=cam.well;
+  if(L){const r=L.el.getBoundingClientRect();
+    if(r.width&&r.height){const d=Math.hypot(Math.max(r.left-x,0,x-r.right),Math.max(r.top-y,0,y-r.bottom));
+      if(cam.closing||cam.both||d<=W){L.out=0;cam.lastTarget=L.el;return {...wellPoint(r,x,y),inside:true}}
+      if(!L.out)L.out=now;
+      if(now-L.out<(d>W*2.2?120:350)){cam.lastTarget=L.el;return {...wellPoint(r,x,y),inside:true}}}
+    cam.well=null}
+  const a=assist(x,y);
+  // the pointer has landed on a target: lock it
+  if(W&&cam.lastTarget&&!dragging){const r=cam.lastTarget.getBoundingClientRect();
+    if(a.x>=r.left&&a.x<=r.right&&a.y>=r.top&&a.y<=r.bottom)cam.well={el:cam.lastTarget,out:0}}
+  return a}
 function hoverAt(){const el=document.elementFromPoint(cam.x,cam.y),b=el&&(el.closest('#calib button,#menu button,#dock button,#menubar button,#ql button,#hint button,#tune button,.win .l,.win .tool')||el.closest('.icon:not(.ghost)'));
   if(b!==cam.hov){if(cam.hov)cam.hov.classList.remove('chov','dwell');cam.hov=b;cam.hovT=performance.now();cam.dwelt=false;if(b){b.classList.add('chov');if(b.closest('#calib')&&!b.disabled&&!b.classList.contains('sec'))b.classList.add('dwell')}}
   else if(b&&!cam.dwelt&&!cam.pinch&&!cam.both&&b.closest('#calib')&&!b.disabled&&!b.classList.contains('sec')&&performance.now()-cam.hovT>1500){cam.dwelt=true;b.classList.remove('dwell');b.click()}
@@ -1220,7 +1338,10 @@ function hoverAt(){const el=document.elementFromPoint(cam.x,cam.y),b=el&&(el.clo
 function onFace(L,bL,bR,M){
   const now=performance.now(),f=feats(L,M),c=Math.max(bL,bR);
   if(calib.step==='gaze'){gazeFrame(f,c);blinkLogic(now,bL,bR);cam.raw=null;drawTune(now,f,bL,bR);return}
-  if(calib.step==='tasks'){taskFrame(f,bL,bR,now);cur.hidden=true;cam.raw=null;drawTune(now,f,bL,bR);return}
+  if(calib.step==='tasks'){taskFrame(f,bL,bR,now);
+    // the pointer shows where your eyes point (smoothed, no pull toward targets); it holds still while you blink
+    if(S.gaze&&c<S.blinkT*.7){const [gx,gy]=gazePoint(f);cam.x=fX(Math.max(0,Math.min(1,gx))*innerWidth,now,S.smooth,S.speed);cam.y=fY(Math.max(0,Math.min(1,gy))*innerHeight,now,S.smooth,S.speed);placeCursor()}
+    cur.hidden=!S.gaze;cam.raw={x:cam.x,y:cam.y};drawTune(now,f,bL,bR);return}
   // the pointer shows as soon as the across axis is calibrated, even mid-setup
   const live=!!S.gaze;cur.hidden=!live;
   if(!live){camStatus(calib.step?'Calibrating':'Calibrate to start');cam.raw=null;drawTune(now,f,bL,bR);return}
@@ -1232,14 +1353,18 @@ function onFace(L,bL,bR,M){
   if(S.dead>0){const a=cam.anchor||(cam.anchor={x:sx,y:sy}),d=Math.hypot(sx-a.x,sy-a.y);if(d>S.dead){const k=(d-S.dead)/d;a.x+=(sx-a.x)*k;a.y+=(sy-a.y)*k}sx=a.x;sy=a.y}else cam.anchor=null;
   cam.filt={x:sx,y:sy};
   // while either eyelid drops the iris reading goes wrong, so the pointer freezes where you were looking just before
-  const closing=c>S.blinkT*.7;
-  if(closing&&!cam.closing){const h=cam.hist.find(p=>p.t>=now-150)||{x:cam.x,y:cam.y,rx:sx,ry:sy};cam.frozen={x:h.x,y:h.y};cam.frozenRaw={x:h.rx,y:h.ry}}
+  const closing=c>S.blinkT*.6;
+  if(closing&&!cam.closing){const h=cam.hist.find(p=>p.t>=now-250)||{x:cam.x,y:cam.y,rx:sx,ry:sy};
+    // locked on a target: the blink lands on it
+    const lw=cam.well&&cam.well.el.getBoundingClientRect();
+    if(lw&&lw.width){const q=wellPoint(lw,h.x,h.y);cam.frozen={x:q.x,y:q.y}}else cam.frozen={x:h.x,y:h.y};
+    cam.frozenRaw={x:h.rx,y:h.ry}}
   if(!closing&&cam.closing)cam.freezeUntil=now+200;
   cam.closing=closing;
   // after a click the pointer stays put briefly, so a second blink lands on the same thing
   if(cam.frozen&&!closing&&now>cam.freezeUntil&&(now>cam.stillUntil||Math.hypot(sx-cam.frozen.x,sy-cam.frozen.y)>140))cam.frozen=null;
   if(cam.frozen){cam.x=cam.frozen.x;cam.y=cam.frozen.y}
-  else{const a=assist(sx,sy);cam.x+=(a.x-cam.x)*.5;cam.y+=(a.y-cam.y)*.5}
+  else{const a=gravity(sx,sy,now);cam.x+=(a.x-cam.x)*.5;cam.y+=(a.y-cam.y)*.5}
   cam.hist.push({t:now,x:cam.x,y:cam.y,rx:sx,ry:sy});while(cam.hist.length&&cam.hist[0].t<now-700)cam.hist.shift();
   placeCursor();
   blinkLogic(now,bL,bR);
@@ -1265,7 +1390,7 @@ function calibIntro(){calib.step=null;cDots(0);
   cSet('Set up eye control','Control the desktop with your eyes',
     'The camera watches your eyes and moves the red pointer to where you look. Sit about an arm’s length from the screen with your face evenly lit. Three steps tune it to you. First, where you look: follow a red dot around the screen, keep watching it while you turn your head a little, then check five more dots. Second, try it out: look into each corner, then select, open and close a folder with your eyes. Third, how firmly you blink. It takes about two minutes, and a record of your calibration is saved at the end.',
     '',[['Skip for now',closeCalib,true],['Start camera',async()=>{$('#cmsg').textContent='Starting the camera…';const ok=await startCam();if(ok)calibGaze();else $('#cmsg').textContent=camStat.textContent}]])}
-const avg=a=>a.reduce((s,f)=>s.map((v,j)=>v+f[j]/a.length),Array(a[0].length).fill(0));
+const avg=a=>{const k=a[0].length,s=Array(k).fill(0),n=Array(k).fill(0);a.forEach(f=>{for(let j=0;j<k;j++)if(Number.isFinite(f[j])){s[j]+=f[j];n[j]++}});return s.map((v,j)=>n[j]?v/n[j]:NaN)};
 const NEED=30;   // frames of steady, on-target looking needed to fill a dot (about 1 s)
 const median=a=>{const b=[...a].sort((p,q)=>p-q);return b.length?b[b.length>>1]:0};
 function calibGaze(){calib.step='gaze';cDots(1);cEl.hidden=true;gcal.hidden=false;cur.hidden=true;showChip('');$('#ghead').hidden=true;
@@ -1281,10 +1406,11 @@ function roughFit(){const M=calib.means,fit=(ys,a,b)=>{const X=M.map(m=>[1,m.f[a
     X.forEach((r,i)=>{for(let p=0;p<3;p++){for(let q=0;q<3;q++)A[p][q]+=r[p]*r[q];v[p]+=r[p]*ys[i]}});A[1][1]+=n*1e-4;A[2][2]+=n*1e-4;return solveLin(A,v)};
   return {x:M.length>=3?fit(M.map(m=>m.x),0,3):null,y:M.length>=5?fit(M.map(m=>m.y),1,2):null}}
 function onTarget(f,p){
-  if((calib.mode==='check'||calib.mode==='corners')){const [x,y]=gazePoint(f);return Math.abs(x-p[0])<.25&&Math.abs(y-p[1])<.28}
+  if(calib.mode==='corners'){const [x,y]=gazePoint(f);return (p[0]>.5?x>.55:x<.45)&&(p[1]>.5?y>.55:y<.45)}
+  if(calib.mode==='check'){const [x,y]=gazePoint(f);return Math.abs(x-p[0])<.3&&Math.abs(y-p[1])<.34}
   const r=calib.rough;if(!r)return true;
   if(r.x&&Math.abs(r.x[0]+r.x[1]*f[0]+r.x[2]*f[3]-p[0])>.2)return false;
-  if(r.y&&Math.abs(r.y[0]+r.y[1]*f[1]+r.y[2]*f[2]-p[1])>.22)return false;
+  if(r.y&&Math.abs(r.y[0]+r.y[1]*f[1]+r.y[2]*f[2]-p[1])>.32)return false;
   return true}
 function gazeTick(){if(calib.step!=='gaze')return;const now=performance.now();
   if(now-cam.lastSeen>350){gmsg.textContent='I can’t see your face. Face the camera.';gdot.className='wait';requestAnimationFrame(gazeTick);return}
@@ -1297,7 +1423,7 @@ function gazeTick(){if(calib.step!=='gaze')return;const now=performance.now();
   const step=` · ${calib.i+1} of ${calib.pts.length}`,pre=calib.mode==='check'?'Checking the reach. ':calib.mode==='corners'?'Look into each corner. ':'';
   gmsg.textContent=pre+(calib.phase==='move'?'Follow the red dot with your eyes':calib.state==='ok'?'Good, keep looking at the dot':
     calib.state==='closed'?'Keep your eyes open':calib.state==='nojump'||calib.state==='off'?'Look directly at the dot':'Hold your eyes still on the dot')+step+
-    (calib.phase==='look'&&now-calib.lookT>8000&&calib.state!=='ok'?'. Keep your head still and face the screen.':'');
+    (calib.phase==='look'&&now-calib.lookT>6000&&calib.state!=='ok'?'. Keep your head still and face the screen.':'');
   requestAnimationFrame(gazeTick)}
 function finishPoint(now){const p=calib.pts[calib.i];
   if((calib.mode==='check'||calib.mode==='corners')){const cm=calib.mode==='corners';(cm?calib.corners:calib.check).push({x:p[0],y:p[1],px:median(calib.pt.map(q=>q[0])),py:median(calib.pt.map(q=>q[1]))});
@@ -1318,22 +1444,22 @@ function finishPoint(now){const p=calib.pts[calib.i];
   newPoint(now)}
 function gazeFrame(f,c){if(calib.mode==='head'){headFrame(f,c);return}
   if(calib.phase!=='look')return;const now=performance.now(),p=calib.pts[calib.i];
-  if(c>.35){calib.state='closed';calib.buf=[];return}
+  if(c>Math.max(.5,S.blinkT*.85)){calib.state='closed';calib.buf=[];return}
   calib.buf.push({t:now,f});while(calib.buf.length&&calib.buf[0].t<now-300)calib.buf.shift();
   // 1. the eyes (or head) must have jumped away from where they rested on the previous dot
   const prev=(calib.mode==='check'||calib.mode==='corners')?calib.lastF:calib.means.length&&calib.means[calib.means.length-1].f;
   if(!calib.moved&&prev){if(Math.abs(f[0]-prev[0])>.03||Math.abs(f[1]-prev[1])>.015||Math.abs(f[2]-prev[2])>.03||Math.abs(f[3]-prev[3])>.04||Math.abs(f[4]-prev[4])>.04)calib.moved=true}
-  if(!prev)calib.moved=true;
+  if(!prev||now-calib.lookT>700)calib.moved=true;
   // 2. they must be holding still: a fixation, not a glance
   const rng=j=>{let lo=1e9,hi=-1e9;calib.buf.forEach(b=>{lo=Math.min(lo,b.f[j]);hi=Math.max(hi,b.f[j])});return hi-lo};
-  const steady=calib.buf.length>=5&&rng(0)<.04&&rng(1)<.03&&rng(2)<.04&&rng(3)<.05&&rng(4)<.05;
+  const steady=calib.buf.length>=5&&rng(0)<.04&&rng(1)<.03&&rng(2)<.06&&rng(3)<.07&&rng(4)<.07;
   // 3. where they point must roughly match this dot (relaxed after 8 s so nobody gets stuck)
-  const aimed=now-calib.lookT>8000||onTarget(f,p);
+  const aimed=now-calib.lookT>3000||onTarget(f,p);
   if(!calib.moved)calib.state='nojump';else if(!aimed)calib.state='off';else if(!steady)calib.state='unsteady';else calib.state='ok';
   if(calib.state==='ok'){
     if((calib.mode==='check'||calib.mode==='corners')){calib.ptF.push(f);calib.pt.push(gazePoint(f))}
     else{if(calib.pt.length>4){const m=avg(calib.pt);if(Math.abs(f[0]-m[0])>.045||Math.abs(f[1]-m[1])>.03)calib.pt=[]}calib.pt.push(f)}}
-  else if(calib.pt.length)calib.pt.splice(0,calib.state==='unsteady'?1:2)}   // not looking: the ring drains
+  else if(calib.pt.length&&calib.state!=='unsteady')calib.pt.splice(0,1)}   // not looking: the ring drains
 
 /* part 2: look at one dot while moving your head, so head movement can be told apart from eye movement */
 function startHead(now){calib.mode='head';calib.head={t0:now,base:null,yaw:[0,0],pitch:[0,0],n:0};gdot.className='';gdot.style.setProperty('--p',0);
@@ -1408,7 +1534,7 @@ function drawTune(now,f,bL,bR){if($('#tune').hidden||now-lastDraw<66)return;last
   const deg=v=>(v>=0?'+':'−')+Math.abs(v).toFixed(1)+'°';
   $('#r_ptr').textContent=cur.hidden?'–':`${Math.round(cam.x)}, ${Math.round(cam.y)} px`;
   $('#r_yaw').textContent=deg(f[3]*57.3);$('#r_pitch').textContent=deg(f[4]*57.3);
-  $('#r_open').textContent=Math.round((1-Math.max(bL,bR))*100)+'%'}
+  $('#r_open').textContent=Math.round((1-Math.max(bL,bR))*100)+'%';nnPanel()}
 // re-centre: look at the middle dot until it fills, and the offsets shift so that look lands in the middle
 const rc={on:false,pts:[],buf:[]};
 function startRecentre(){if(!cam.on){tnote('Turn on the camera first.');return}if(!S.gaze){tnote('Run the calibration first, then re-centre.');return}
@@ -1457,7 +1583,7 @@ function startCorners(now){calib.mode='corners';calib.step='gaze';cDots(2);gcal.
 const TASKS=[{key:'select',name:'Select the folder',say:f=>`Look at the ${f} folder and blink once to select it.`},
   {key:'open',name:'Open the folder',say:f=>`Now blink twice, quickly, to open ${f}.`},
   {key:'close',name:'Close the window',say:()=>'Look at the red close button at the top-left of the window and blink once to close it.'}];
-function startTasks(){gcal.hidden=true;cEl.hidden=true;cur.hidden=true;calib.step='tasks';calib.mode='tasks';cDots(2);
+function startTasks(){gcal.hidden=true;cEl.hidden=true;cur.hidden=!S.gaze;cam.frozen=null;calib.step='tasks';calib.mode='tasks';cDots(2);
   wins=[];setMC(false);sel.clear();renderAll();closeMenu();
   const it=children('desktop').find(i=>i.kind==='folder'&&i.name==='Screenshots')||children('desktop').find(i=>i.kind==='folder');
   if(!it){finishTasks();return}
@@ -1475,7 +1601,11 @@ function taskFrame(f,bL,bR,now){const t=calib.task;if(!t)return;const T=S.blinkT
   if(c<.35){t.buf.push({t:now,f});while(t.buf.length&&t.buf[0].t<now-1200)t.buf.shift()}
   const closedNow=t.closed?(bL>T-.12&&bR>T-.12):(bL>T&&bR>T);
   if(closedNow&&!t.closed){t.closed=true;t.closedT=now;t.snap=t.buf.filter(b=>b.t>=now-550&&b.t<=now-120).map(b=>b.f)}
-  if(!closedNow&&t.closed){t.closed=false;const dur=now-t.closedT;if(dur>=S.blinkMin&&dur<=CLICK_MAX()&&t.snap&&t.snap.length>=4)taskBlink(t.snap,now)}
+  if(!closedNow&&t.closed){t.closed=false;const dur=now-t.closedT;
+    // in a quick double blink there are only a few open-eye frames between the blinks, so the second blink reuses the first blink's look
+    const look=t.pend&&t.pend.frames?t.pend.frames:t.snap;   // the eyes are still reopening from the first blink, so that look is the reliable one
+    if(dur>=S.blinkMin&&dur<=CLICK_MAX()&&look&&look.length>=(t.pend?1:4))taskBlink(look,now)
+    else if(dur>=S.blinkMin&&dur<=CLICK_MAX())showTask(TASKS[t.i].key==='open'&&t.pend?'Almost: blink once more, a little slower.':'I couldn’t see your eyes just before that blink. Face the camera and blink again.')}
   // a double blink that never got its second blink
   if(t.pend&&now-t.pend.t>S.dblMs){t.pend=null;showTask('Blink twice, quickly, to open the folder.')}}
 function taskBlink(frames,now){const t=calib.task,T=TASKS[t.i],el=taskTarget();if(!el)return;
@@ -1485,7 +1615,7 @@ function taskBlink(frames,now){const t=calib.task,T=TASKS[t.i],el=taskTarget();i
   if(err>Math.max(320,Math.min(innerWidth,innerHeight)*.42)){showTask(`That blink came while you were looking elsewhere. Look right at the highlighted ${T.key==='close'?'button':'folder'} and blink again.`);return}
   const g='t'+(t.n++);frames.forEach(f=>calib.samples.push({f,x:tx,y:ty,g}));t.res.push({task:T.key==='open'?`${T.name}, ${t.pend?'second':'first'} blink`:T.name,x:tx,y:ty,px,py,err});beep(1150,.05);
   if(T.key==='select'){sel=new Set([t.id]);renderSel();nextTask()}
-  else if(T.key==='open'){if(!t.pend){t.pend={t:now};showTask('One more blink…');return}t.pend=null;openFolder(t.id);setTimeout(nextTask,350)}
+  else if(T.key==='open'){if(!t.pend){t.pend={t:now,frames};showTask('One more blink…');return}t.pend=null;openFolder(t.id);setTimeout(nextTask,350)}
   else if(T.key==='close'){const w=el.closest('.win');if(w)winAction(+w.dataset.win,'close');finishTasks()}}
 function nextTask(){const t=calib.task;t.i++;t.pend=null;showTask()}
 function finishTasks(){$('#ctask').hidden=true;$('#tring').hidden=true;
@@ -1509,6 +1639,10 @@ function calibText(){const p=S.profile||{},st=S.calibStats||{},d=new Date(),a=S.
     'SETUP',pad('Window',`${innerWidth} × ${innerHeight} px, pixel ratio ${devicePixelRatio}`),
     pad('Camera',vid.videoWidth?`${vid.videoWidth} × ${vid.videoHeight}`:'not running'),pad('Browser',navigator.userAgent),'',
     'CALIBRATION',pad('Steps','13 dots, head-movement pass, 5 reach-check dots, 4 corners, 3 folder tasks'),
+    pad('Gaze model',S.nn==='off'?'off (eye landmarks only)':`${NN_MODELS[S.nn].name}${nn.ep?' on '+nn.ep:''}${nn.fps?', '+Math.round(nn.fps)+' per second':''}`),
+    pad('Pointer uses',!m?'–':usesNN(m)?'gaze model + eye landmarks':'eye landmarks only'),
+    pad('Dot accuracy, landmarks only',m&&m.looLm!=null?m.looLm+' px':'–'),
+    pad('Dot accuracy, with gaze model',m&&m.looNN!=null?m.looNN+' px':S.nn==='off'?'not used':'not available (the model wasn’t running during calibration)'),
     pad('Head-movement frames',st.headFrames??'–'),
     pad('Accuracy after the dots',st.dots!=null?st.dots+' px (each dot left out of the fit)':'–'),
     pad('Corners and tasks, before refit',st.before!=null?st.before+' px':'–'),
@@ -1520,11 +1654,11 @@ function calibText(){const p=S.profile||{},st=S.calibStats||{},d=new Date(),a=S.
     pad('Centre offset across',pxX(S.offX)),pad('Centre offset up and down',pxY(S.offY)),
     pad('Flip across / up and down',`${S.invX?'on':'off'} / ${S.invY?'on':'off'}`),
     pad('Smoothing',`${S.smooth} (${TUNE.smooth[1](S.smooth)})`),pad('Follows fast eye jumps',`${S.speed} (${TUNE.speed[1](S.speed)})`),
-    pad('Ignore wobble under',TUNE.dead[1](S.dead)),pad('Pull toward targets',S.snap?`on, reach ${S.snapR} px, strength ${Math.round(S.snapW*100)}%`:'off'),
+    pad('Ignore wobble under',TUNE.dead[1](S.dead)),pad('Gravity well',+S.wellR?S.wellR+' px around targets':'off'),pad('Pull toward targets',S.snap?`on, reach ${S.snapR} px, strength ${Math.round(S.snapW*100)}%`:'off'),
     pad('Learn drift from clicks',S.drift?`on (current drift ${pxX(S.gazeOff.x)}, ${pxY(S.gazeOff.y)})`:'off'),'',
     'BLINK',pad('Blink must be',`${firmLabel(S.blinkT)} (threshold ${S.blinkT})`),pad('Ignore blinks shorter than',S.blinkMin+' ms'),
     pad('Long blink after',S.longMs+' ms'),pad('Double blink within',S.dblMs+' ms'),'',
-    'MODEL (for reloading)',m?JSON.stringify({v:m.v,mu:m.mu,sd:m.sd,bx:m.bx,by:m.by,cx:m.cx,cy:m.cy,loo:m.loo,aff:S.gazeAff}):'none'];
+    'MODEL (for reloading)',m?JSON.stringify({v:m.v,idx:m.idx,nnKey:m.nnKey,mu:m.mu,sd:m.sd,bx:m.bx,by:m.by,cx:m.cx,cy:m.cy,loo:m.loo,aff:S.gazeAff}):'none'];
   return L.join('\n')+'\n'}
 const cornerName=l=>(l.y<.5?'Top':'Bottom')+'-'+(l.x<.5?'left':'right')+' corner';
 function saveCalibFile(){if(!S.gaze){tnote('Calibrate first, then save.');return}
@@ -1547,6 +1681,8 @@ function boot(){stage.style.setProperty('--s',S.scale);wall.className='w'+(S.wal
   renderAll();if(!S.calibrated)openCalib();else if(S.hint)showHint()}
 addEventListener('resize',()=>{const W=stage.clientWidth,dx=W-lastW;lastW=W;
   children('desktop').forEach(i=>{const [x,y]=clampPos(i.x+dx,i.y);i.x=x;i.y=y});positionIcons();applyMC();save()});
+// a handle for testing and debugging from the browser console
+window.__glance={S:()=>S,nn,cam,startCam,nnCrop,feats,fitBest,gazePoint,save,vid,calibText,startTasks,calibGaze,gravity,calib:()=>calib,wins:()=>wins};
 boot();
 })();
 </script>

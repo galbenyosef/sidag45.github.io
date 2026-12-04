@@ -1,0 +1,1686 @@
+00:00.016  color_management | Using config from OCIO: "/Applications/Blender.app/Contents/Resources/5.3/datafiles/colormanagement/config.ocio"
+00:00.395  blend            | Read blend: "/Users/siddharthagarwal/Desktop/sidag45.github.io/XR Projects/Bench Press Dumbbell/bench_press.blend"
+00:00.404  render           | Rendering animation (frames 1..240)
+00:00.409  render           | Rendering frame 1
+00:00.409  render           | Start rendering: Scene, ViewLayer
+00:00.409  render           | Engine: EEVEE
+00:01.071  render           | Fra: 1 | Rendering 1 / 24 samples
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
+00:01.614  render           | Fra: 1 | Rendering 24 / 24 samples
+00:01.695  render           | Video append frame 1
+00:01.696  render           | Time: 00:01.28 (Saving: 00:00.01)
+00:01.696  render           | Rendering frame 2
+00:01.696  render           | Start rendering: Scene, ViewLayer
+00:01.696  render           | Engine: EEVEE
+00:01.702  render           | Fra: 2 | Rendering 1 / 24 samples
+00:02.099  render           | Fra: 2 | Rendering 24 / 24 samples
+00:02.164  render           | Video append frame 2
+00:02.164  render           | Time: 00:00.46 (Saving: 00:00.01)
+00:02.164  render           | Rendering frame 3
+00:02.164  render           | Start rendering: Scene, ViewLayer
+00:02.164  render           | Engine: EEVEE
+00:02.168  render           | Fra: 3 | Rendering 1 / 24 samples
+00:02.570  render           | Fra: 3 | Rendering 24 / 24 samples
+00:02.630  render           | Video append frame 3
+00:02.630  render           | Time: 00:00.46 (Saving: 00:00.00)
+00:02.630  render           | Rendering frame 4
+00:02.630  render           | Start rendering: Scene, ViewLayer
+00:02.630  render           | Engine: EEVEE
+00:02.634  render           | Fra: 4 | Rendering 1 / 24 samples
+00:03.031  render           | Fra: 4 | Rendering 24 / 24 samples
+00:03.092  render           | Video append frame 4
+00:03.092  render           | Time: 00:00.46 (Saving: 00:00.01)
+00:03.092  render           | Rendering frame 5
+00:03.092  render           | Start rendering: Scene, ViewLayer
+00:03.092  render           | Engine: EEVEE
+00:03.096  render           | Fra: 5 | Rendering 1 / 24 samples
+00:03.493  render           | Fra: 5 | Rendering 24 / 24 samples
+00:03.553  render           | Video append frame 5
+00:03.553  render           | Time: 00:00.46 (Saving: 00:00.01)
+00:03.553  render           | Rendering frame 6
+00:03.553  render           | Start rendering: Scene, ViewLayer
+00:03.553  render           | Engine: EEVEE
+00:03.557  render           | Fra: 6 | Rendering 1 / 24 samples
+00:03.966  render           | Fra: 6 | Rendering 24 / 24 samples
+00:04.027  render           | Video append frame 6
+00:04.027  render           | Time: 00:00.47 (Saving: 00:00.00)
+00:04.027  render           | Rendering frame 7
+00:04.027  render           | Start rendering: Scene, ViewLayer
+00:04.027  render           | Engine: EEVEE
+00:04.031  render           | Fra: 7 | Rendering 1 / 24 samples
+00:04.426  render           | Fra: 7 | Rendering 24 / 24 samples
+00:04.485  render           | Video append frame 7
+00:04.485  render           | Time: 00:00.45 (Saving: 00:00.00)
+00:04.486  render           | Rendering frame 8
+00:04.486  render           | Start rendering: Scene, ViewLayer
+00:04.486  render           | Engine: EEVEE
+00:04.490  render           | Fra: 8 | Rendering 1 / 24 samples
+00:04.881  render           | Fra: 8 | Rendering 24 / 24 samples
+00:04.941  render           | Video append frame 8
+00:04.941  render           | Time: 00:00.45 (Saving: 00:00.00)
+00:04.941  render           | Rendering frame 9
+00:04.941  render           | Start rendering: Scene, ViewLayer
+00:04.941  render           | Engine: EEVEE
+00:04.945  render           | Fra: 9 | Rendering 1 / 24 samples
+00:05.340  render           | Fra: 9 | Rendering 24 / 24 samples
+00:05.400  render           | Video append frame 9
+00:05.401  render           | Time: 00:00.45 (Saving: 00:00.00)
+00:05.401  render           | Rendering frame 10
+00:05.401  render           | Start rendering: Scene, ViewLayer
+00:05.401  render           | Engine: EEVEE
+00:05.404  render           | Fra: 10 | Rendering 1 / 24 samples
+00:05.801  render           | Fra: 10 | Rendering 24 / 24 samples
+00:05.861  render           | Video append frame 10
+00:05.861  render           | Time: 00:00.46 (Saving: 00:00.00)
+00:05.861  render           | Rendering frame 11
+00:05.861  render           | Start rendering: Scene, ViewLayer
+00:05.861  render           | Engine: EEVEE
+00:05.866  render           | Fra: 11 | Rendering 1 / 24 samples
+00:06.263  render           | Fra: 11 | Rendering 24 / 24 samples
+00:06.325  render           | Video append frame 11
+00:06.325  render           | Time: 00:00.46 (Saving: 00:00.01)
+00:06.325  render           | Rendering frame 12
+00:06.325  render           | Start rendering: Scene, ViewLayer
+00:06.325  render           | Engine: EEVEE
+00:06.329  render           | Fra: 12 | Rendering 1 / 24 samples
+00:06.726  render           | Fra: 12 | Rendering 24 / 24 samples
+00:06.787  render           | Video append frame 12
+00:06.787  render           | Time: 00:00.46 (Saving: 00:00.00)
+00:06.787  render           | Rendering frame 13
+00:06.787  render           | Start rendering: Scene, ViewLayer
+00:06.787  render           | Engine: EEVEE
+00:06.791  render           | Fra: 13 | Rendering 1 / 24 samples
+00:07.188  render           | Fra: 13 | Rendering 24 / 24 samples
+00:07.250  render           | Video append frame 13
+00:07.250  render           | Time: 00:00.46 (Saving: 00:00.01)
+00:07.250  render           | Rendering frame 14
+00:07.250  render           | Start rendering: Scene, ViewLayer
+00:07.250  render           | Engine: EEVEE
+00:07.254  render           | Fra: 14 | Rendering 1 / 24 samples
+00:07.645  render           | Fra: 14 | Rendering 24 / 24 samples
+00:07.708  render           | Video append frame 14
+00:07.708  render           | Time: 00:00.45 (Saving: 00:00.01)
+00:07.708  render           | Rendering frame 15
+00:07.708  render           | Start rendering: Scene, ViewLayer
+00:07.708  render           | Engine: EEVEE
+00:07.712  render           | Fra: 15 | Rendering 1 / 24 samples
+00:08.104  render           | Fra: 15 | Rendering 24 / 24 samples
+00:08.166  render           | Video append frame 15
+00:08.166  render           | Time: 00:00.45 (Saving: 00:00.01)
+00:08.166  render           | Rendering frame 16
+00:08.167  render           | Start rendering: Scene, ViewLayer
+00:08.167  render           | Engine: EEVEE
+00:08.171  render           | Fra: 16 | Rendering 1 / 24 samples
+00:08.566  render           | Fra: 16 | Rendering 24 / 24 samples
+00:08.627  render           | Video append frame 16
+00:08.627  render           | Time: 00:00.46 (Saving: 00:00.00)
+00:08.627  render           | Rendering frame 17
+00:08.627  render           | Start rendering: Scene, ViewLayer
+00:08.627  render           | Engine: EEVEE
+00:08.632  render           | Fra: 17 | Rendering 1 / 24 samples
+00:09.033  render           | Fra: 17 | Rendering 24 / 24 samples
+00:09.094  render           | Video append frame 17
+00:09.094  render           | Time: 00:00.46 (Saving: 00:00.01)
+00:09.094  render           | Rendering frame 18
+00:09.094  render           | Start rendering: Scene, ViewLayer
+00:09.094  render           | Engine: EEVEE
+00:09.098  render           | Fra: 18 | Rendering 1 / 24 samples
+00:09.495  render           | Fra: 18 | Rendering 24 / 24 samples
+00:09.555  render           | Video append frame 18
+00:09.556  render           | Time: 00:00.46 (Saving: 00:00.01)
+00:09.556  render           | Rendering frame 19
+00:09.556  render           | Start rendering: Scene, ViewLayer
+00:09.556  render           | Engine: EEVEE
+00:09.560  render           | Fra: 19 | Rendering 1 / 24 samples
+00:09.957  render           | Fra: 19 | Rendering 24 / 24 samples
+00:10.018  render           | Video append frame 19
+00:10.018  render           | Time: 00:00.46 (Saving: 00:00.01)
+00:10.018  render           | Rendering frame 20
+00:10.018  render           | Start rendering: Scene, ViewLayer
+00:10.018  render           | Engine: EEVEE
+00:10.022  render           | Fra: 20 | Rendering 1 / 24 samples
+00:10.417  render           | Fra: 20 | Rendering 24 / 24 samples
+00:10.476  render           | Video append frame 20
+00:10.476  render           | Time: 00:00.45 (Saving: 00:00.00)
+00:10.476  render           | Rendering frame 21
+00:10.477  render           | Start rendering: Scene, ViewLayer
+00:10.477  render           | Engine: EEVEE
+00:10.481  render           | Fra: 21 | Rendering 1 / 24 samples
+00:10.878  render           | Fra: 21 | Rendering 24 / 24 samples
+00:10.940  render           | Video append frame 21
+00:10.940  render           | Time: 00:00.46 (Saving: 00:00.01)
+00:10.940  render           | Rendering frame 22
+00:10.940  render           | Start rendering: Scene, ViewLayer
+00:10.940  render           | Engine: EEVEE
+00:10.944  render           | Fra: 22 | Rendering 1 / 24 samples
+00:11.341  render           | Fra: 22 | Rendering 24 / 24 samples
+00:11.401  render           | Video append frame 22
+00:11.402  render           | Time: 00:00.46 (Saving: 00:00.01)
+00:11.402  render           | Rendering frame 23
+00:11.402  render           | Start rendering: Scene, ViewLayer
+00:11.402  render           | Engine: EEVEE
+00:11.405  render           | Fra: 23 | Rendering 1 / 24 samples
+00:11.799  render           | Fra: 23 | Rendering 24 / 24 samples
+00:11.860  render           | Video append frame 23
+00:11.860  render           | Time: 00:00.45 (Saving: 00:00.00)
+00:11.860  render           | Rendering frame 24
+00:11.860  render           | Start rendering: Scene, ViewLayer
+00:11.860  render           | Engine: EEVEE
+00:11.864  render           | Fra: 24 | Rendering 1 / 24 samples
+00:12.259  render           | Fra: 24 | Rendering 24 / 24 samples
+00:12.320  render           | Video append frame 24
+00:12.320  render           | Time: 00:00.46 (Saving: 00:00.00)
+00:12.320  render           | Rendering frame 25
+00:12.320  render           | Start rendering: Scene, ViewLayer
+00:12.320  render           | Engine: EEVEE
+00:12.328  render           | Fra: 25 | Rendering 1 / 24 samples
+00:12.718  render           | Fra: 25 | Rendering 24 / 24 samples
+00:12.780  render           | Video append frame 25
+00:12.780  render           | Time: 00:00.45 (Saving: 00:00.00)
+00:12.780  render           | Rendering frame 26
+00:12.780  render           | Start rendering: Scene, ViewLayer
+00:12.780  render           | Engine: EEVEE
+00:12.784  render           | Fra: 26 | Rendering 1 / 24 samples
+00:13.179  render           | Fra: 26 | Rendering 24 / 24 samples
+00:13.270  render           | Video append frame 26
+00:13.271  render           | Time: 00:00.49 (Saving: 00:00.03)
+00:13.271  render           | Rendering frame 27
+00:13.271  render           | Start rendering: Scene, ViewLayer
+00:13.271  render           | Engine: EEVEE
+00:13.277  render           | Fra: 27 | Rendering 1 / 24 samples
+00:13.667  render           | Fra: 27 | Rendering 24 / 24 samples
+00:13.728  render           | Video append frame 27
+00:13.729  render           | Time: 00:00.45 (Saving: 00:00.01)
+00:13.731  render           | Rendering frame 28
+00:13.731  render           | Start rendering: Scene, ViewLayer
+00:13.732  render           | Engine: EEVEE
+00:13.737  render           | Fra: 28 | Rendering 1 / 24 samples
+00:14.131  render           | Fra: 28 | Rendering 24 / 24 samples
+00:14.191  render           | Video append frame 28
+00:14.191  render           | Time: 00:00.46 (Saving: 00:00.01)
+00:14.191  render           | Rendering frame 29
+00:14.193  render           | Start rendering: Scene, ViewLayer
+00:14.193  render           | Engine: EEVEE
+00:14.197  render           | Fra: 29 | Rendering 1 / 24 samples
+00:14.592  render           | Fra: 29 | Rendering 24 / 24 samples
+00:14.652  render           | Video append frame 29
+00:14.652  render           | Time: 00:00.45 (Saving: 00:00.00)
+00:14.652  render           | Rendering frame 30
+00:14.652  render           | Start rendering: Scene, ViewLayer
+00:14.652  render           | Engine: EEVEE
+00:14.656  render           | Fra: 30 | Rendering 1 / 24 samples
+00:15.050  render           | Fra: 30 | Rendering 24 / 24 samples
+00:15.111  render           | Video append frame 30
+00:15.111  render           | Time: 00:00.45 (Saving: 00:00.00)
+00:15.111  render           | Rendering frame 31
+00:15.111  render           | Start rendering: Scene, ViewLayer
+00:15.111  render           | Engine: EEVEE
+00:15.115  render           | Fra: 31 | Rendering 1 / 24 samples
+00:15.509  render           | Fra: 31 | Rendering 24 / 24 samples
+00:15.570  render           | Video append frame 31
+00:15.570  render           | Time: 00:00.45 (Saving: 00:00.00)
+00:15.570  render           | Rendering frame 32
+00:15.570  render           | Start rendering: Scene, ViewLayer
+00:15.570  render           | Engine: EEVEE
+00:15.574  render           | Fra: 32 | Rendering 1 / 24 samples
+00:15.969  render           | Fra: 32 | Rendering 24 / 24 samples
+00:16.031  render           | Video append frame 32
+00:16.031  render           | Time: 00:00.46 (Saving: 00:00.00)
+00:16.031  render           | Rendering frame 33
+00:16.031  render           | Start rendering: Scene, ViewLayer
+00:16.031  render           | Engine: EEVEE
+00:16.034  render           | Fra: 33 | Rendering 1 / 24 samples
+00:16.437  render           | Fra: 33 | Rendering 24 / 24 samples
+00:16.496  render           | Video append frame 33
+00:16.496  render           | Time: 00:00.46 (Saving: 00:00.00)
+00:16.497  render           | Rendering frame 34
+00:16.497  render           | Start rendering: Scene, ViewLayer
+00:16.497  render           | Engine: EEVEE
+00:16.500  render           | Fra: 34 | Rendering 1 / 24 samples
+00:16.894  render           | Fra: 34 | Rendering 24 / 24 samples
+00:16.953  render           | Video append frame 34
+00:16.953  render           | Time: 00:00.45 (Saving: 00:00.00)
+00:16.953  render           | Rendering frame 35
+00:16.953  render           | Start rendering: Scene, ViewLayer
+00:16.953  render           | Engine: EEVEE
+00:16.957  render           | Fra: 35 | Rendering 1 / 24 samples
+00:17.352  render           | Fra: 35 | Rendering 24 / 24 samples
+00:17.414  render           | Video append frame 35
+00:17.414  render           | Time: 00:00.46 (Saving: 00:00.00)
+00:17.414  render           | Rendering frame 36
+00:17.414  render           | Start rendering: Scene, ViewLayer
+00:17.414  render           | Engine: EEVEE
+00:17.418  render           | Fra: 36 | Rendering 1 / 24 samples
+00:17.813  render           | Fra: 36 | Rendering 24 / 24 samples
+00:17.873  render           | Video append frame 36
+00:17.873  render           | Time: 00:00.45 (Saving: 00:00.00)
+00:17.873  render           | Rendering frame 37
+00:17.874  render           | Start rendering: Scene, ViewLayer
+00:17.874  render           | Engine: EEVEE
+00:17.878  render           | Fra: 37 | Rendering 1 / 24 samples
+00:18.275  render           | Fra: 37 | Rendering 24 / 24 samples
+00:18.335  render           | Video append frame 37
+00:18.335  render           | Time: 00:00.46 (Saving: 00:00.00)
+00:18.335  render           | Rendering frame 38
+00:18.335  render           | Start rendering: Scene, ViewLayer
+00:18.335  render           | Engine: EEVEE
+00:18.339  render           | Fra: 38 | Rendering 1 / 24 samples
+00:18.733  render           | Fra: 38 | Rendering 24 / 24 samples
+00:18.793  render           | Video append frame 38
+00:18.793  render           | Time: 00:00.45 (Saving: 00:00.00)
+00:18.793  render           | Rendering frame 39
+00:18.793  render           | Start rendering: Scene, ViewLayer
+00:18.793  render           | Engine: EEVEE
+00:18.797  render           | Fra: 39 | Rendering 1 / 24 samples
+00:19.192  render           | Fra: 39 | Rendering 24 / 24 samples
+00:19.254  render           | Video append frame 39
+00:19.254  render           | Time: 00:00.46 (Saving: 00:00.00)
+00:19.254  render           | Rendering frame 40
+00:19.254  render           | Start rendering: Scene, ViewLayer
+00:19.254  render           | Engine: EEVEE
+00:19.259  render           | Fra: 40 | Rendering 1 / 24 samples
+00:19.653  render           | Fra: 40 | Rendering 24 / 24 samples
+00:19.712  render           | Video append frame 40
+00:19.712  render           | Time: 00:00.45 (Saving: 00:00.00)
+00:19.712  render           | Rendering frame 41
+00:19.712  render           | Start rendering: Scene, ViewLayer
+00:19.712  render           | Engine: EEVEE
+00:19.715  render           | Fra: 41 | Rendering 1 / 24 samples
+00:20.112  render           | Fra: 41 | Rendering 24 / 24 samples
+00:20.172  render           | Video append frame 41
+00:20.172  render           | Time: 00:00.46 (Saving: 00:00.00)
+00:20.172  render           | Rendering frame 42
+00:20.172  render           | Start rendering: Scene, ViewLayer
+00:20.172  render           | Engine: EEVEE
+00:20.176  render           | Fra: 42 | Rendering 1 / 24 samples
+00:20.570  render           | Fra: 42 | Rendering 24 / 24 samples
+00:20.629  render           | Video append frame 42
+00:20.629  render           | Time: 00:00.45 (Saving: 00:00.00)
+00:20.629  render           | Rendering frame 43
+00:20.629  render           | Start rendering: Scene, ViewLayer
+00:20.629  render           | Engine: EEVEE
+00:20.633  render           | Fra: 43 | Rendering 1 / 24 samples
+00:21.029  render           | Fra: 43 | Rendering 24 / 24 samples
+00:21.088  render           | Video append frame 43
+00:21.089  render           | Time: 00:00.45 (Saving: 00:00.00)
+00:21.089  render           | Rendering frame 44
+00:21.089  render           | Start rendering: Scene, ViewLayer
+00:21.089  render           | Engine: EEVEE
+00:21.093  render           | Fra: 44 | Rendering 1 / 24 samples
+00:21.486  render           | Fra: 44 | Rendering 24 / 24 samples
+00:21.546  render           | Video append frame 44
+00:21.547  render           | Time: 00:00.45 (Saving: 00:00.00)
+00:21.547  render           | Rendering frame 45
+00:21.547  render           | Start rendering: Scene, ViewLayer
+00:21.547  render           | Engine: EEVEE
+00:21.551  render           | Fra: 45 | Rendering 1 / 24 samples
+00:21.947  render           | Fra: 45 | Rendering 24 / 24 samples
+00:22.007  render           | Video append frame 45
+00:22.007  render           | Time: 00:00.46 (Saving: 00:00.00)
+00:22.007  render           | Rendering frame 46
+00:22.007  render           | Start rendering: Scene, ViewLayer
+00:22.007  render           | Engine: EEVEE
+00:22.011  render           | Fra: 46 | Rendering 1 / 24 samples
+00:22.404  render           | Fra: 46 | Rendering 24 / 24 samples
+00:22.464  render           | Video append frame 46
+00:22.464  render           | Time: 00:00.45 (Saving: 00:00.00)
+00:22.464  render           | Rendering frame 47
+00:22.464  render           | Start rendering: Scene, ViewLayer
+00:22.464  render           | Engine: EEVEE
+00:22.468  render           | Fra: 47 | Rendering 1 / 24 samples
+00:22.863  render           | Fra: 47 | Rendering 24 / 24 samples
+00:22.926  render           | Video append frame 47
+00:22.926  render           | Time: 00:00.46 (Saving: 00:00.01)
+00:22.926  render           | Rendering frame 48
+00:22.926  render           | Start rendering: Scene, ViewLayer
+00:22.926  render           | Engine: EEVEE
+00:22.930  render           | Fra: 48 | Rendering 1 / 24 samples
+00:23.324  render           | Fra: 48 | Rendering 24 / 24 samples
+00:23.383  render           | Video append frame 48
+00:23.383  render           | Time: 00:00.45 (Saving: 00:00.00)
+00:23.383  render           | Rendering frame 49
+00:23.383  render           | Start rendering: Scene, ViewLayer
+00:23.383  render           | Engine: EEVEE
+00:23.387  render           | Fra: 49 | Rendering 1 / 24 samples
+00:23.784  render           | Fra: 49 | Rendering 24 / 24 samples
+00:23.843  render           | Video append frame 49
+00:23.844  render           | Time: 00:00.46 (Saving: 00:00.00)
+00:23.844  render           | Rendering frame 50
+00:23.844  render           | Start rendering: Scene, ViewLayer
+00:23.844  render           | Engine: EEVEE
+00:23.848  render           | Fra: 50 | Rendering 1 / 24 samples
+00:24.240  render           | Fra: 50 | Rendering 24 / 24 samples
+00:24.299  render           | Video append frame 50
+00:24.299  render           | Time: 00:00.45 (Saving: 00:00.00)
+00:24.299  render           | Rendering frame 51
+00:24.299  render           | Start rendering: Scene, ViewLayer
+00:24.299  render           | Engine: EEVEE
+00:24.303  render           | Fra: 51 | Rendering 1 / 24 samples
+00:24.697  render           | Fra: 51 | Rendering 24 / 24 samples
+00:24.757  render           | Video append frame 51
+00:24.757  render           | Time: 00:00.45 (Saving: 00:00.00)
+00:24.757  render           | Rendering frame 52
+00:24.757  render           | Start rendering: Scene, ViewLayer
+00:24.757  render           | Engine: EEVEE
+00:24.761  render           | Fra: 52 | Rendering 1 / 24 samples
+00:25.153  render           | Fra: 52 | Rendering 24 / 24 samples
+00:25.212  render           | Video append frame 52
+00:25.212  render           | Time: 00:00.45 (Saving: 00:00.00)
+00:25.212  render           | Rendering frame 53
+00:25.212  render           | Start rendering: Scene, ViewLayer
+00:25.212  render           | Engine: EEVEE
+00:25.216  render           | Fra: 53 | Rendering 1 / 24 samples
+00:25.609  render           | Fra: 53 | Rendering 24 / 24 samples
+00:25.669  render           | Video append frame 53
+00:25.669  render           | Time: 00:00.45 (Saving: 00:00.00)
+00:25.669  render           | Rendering frame 54
+00:25.669  render           | Start rendering: Scene, ViewLayer
+00:25.669  render           | Engine: EEVEE
+00:25.673  render           | Fra: 54 | Rendering 1 / 24 samples
+00:26.066  render           | Fra: 54 | Rendering 24 / 24 samples
+00:26.125  render           | Video append frame 54
+00:26.125  render           | Time: 00:00.45 (Saving: 00:00.00)
+00:26.125  render           | Rendering frame 55
+00:26.125  render           | Start rendering: Scene, ViewLayer
+00:26.125  render           | Engine: EEVEE
+00:26.129  render           | Fra: 55 | Rendering 1 / 24 samples
+00:26.523  render           | Fra: 55 | Rendering 24 / 24 samples
+00:26.582  render           | Video append frame 55
+00:26.582  render           | Time: 00:00.45 (Saving: 00:00.00)
+00:26.582  render           | Rendering frame 56
+00:26.582  render           | Start rendering: Scene, ViewLayer
+00:26.582  render           | Engine: EEVEE
+00:26.585  render           | Fra: 56 | Rendering 1 / 24 samples
+00:26.977  render           | Fra: 56 | Rendering 24 / 24 samples
+00:27.038  render           | Video append frame 56
+00:27.038  render           | Time: 00:00.45 (Saving: 00:00.00)
+00:27.038  render           | Rendering frame 57
+00:27.038  render           | Start rendering: Scene, ViewLayer
+00:27.038  render           | Engine: EEVEE
+00:27.042  render           | Fra: 57 | Rendering 1 / 24 samples
+00:27.434  render           | Fra: 57 | Rendering 24 / 24 samples
+00:27.495  render           | Video append frame 57
+00:27.495  render           | Time: 00:00.45 (Saving: 00:00.00)
+00:27.495  render           | Rendering frame 58
+00:27.495  render           | Start rendering: Scene, ViewLayer
+00:27.495  render           | Engine: EEVEE
+00:27.499  render           | Fra: 58 | Rendering 1 / 24 samples
+00:27.893  render           | Fra: 58 | Rendering 24 / 24 samples
+00:27.953  render           | Video append frame 58
+00:27.953  render           | Time: 00:00.45 (Saving: 00:00.00)
+00:27.953  render           | Rendering frame 59
+00:27.953  render           | Start rendering: Scene, ViewLayer
+00:27.953  render           | Engine: EEVEE
+00:27.957  render           | Fra: 59 | Rendering 1 / 24 samples
+00:28.354  render           | Fra: 59 | Rendering 24 / 24 samples
+00:28.413  render           | Video append frame 59
+00:28.413  render           | Time: 00:00.45 (Saving: 00:00.00)
+00:28.413  render           | Rendering frame 60
+00:28.413  render           | Start rendering: Scene, ViewLayer
+00:28.413  render           | Engine: EEVEE
+00:28.417  render           | Fra: 60 | Rendering 1 / 24 samples
+00:28.808  render           | Fra: 60 | Rendering 24 / 24 samples
+00:28.868  render           | Video append frame 60
+00:28.868  render           | Time: 00:00.45 (Saving: 00:00.00)
+00:28.868  render           | Rendering frame 61
+00:28.868  render           | Start rendering: Scene, ViewLayer
+00:28.868  render           | Engine: EEVEE
+00:28.872  render           | Fra: 61 | Rendering 1 / 24 samples
+00:29.264  render           | Fra: 61 | Rendering 24 / 24 samples
+00:29.324  render           | Video append frame 61
+00:29.324  render           | Time: 00:00.45 (Saving: 00:00.00)
+00:29.324  render           | Rendering frame 62
+00:29.324  render           | Start rendering: Scene, ViewLayer
+00:29.324  render           | Engine: EEVEE
+00:29.328  render           | Fra: 62 | Rendering 1 / 24 samples
+00:29.722  render           | Fra: 62 | Rendering 24 / 24 samples
+00:29.781  render           | Video append frame 62
+00:29.781  render           | Time: 00:00.45 (Saving: 00:00.00)
+00:29.781  render           | Rendering frame 63
+00:29.781  render           | Start rendering: Scene, ViewLayer
+00:29.781  render           | Engine: EEVEE
+00:29.785  render           | Fra: 63 | Rendering 1 / 24 samples
+00:30.179  render           | Fra: 63 | Rendering 24 / 24 samples
+00:30.239  render           | Video append frame 63
+00:30.239  render           | Time: 00:00.45 (Saving: 00:00.00)
+00:30.239  render           | Rendering frame 64
+00:30.239  render           | Start rendering: Scene, ViewLayer
+00:30.239  render           | Engine: EEVEE
+00:30.243  render           | Fra: 64 | Rendering 1 / 24 samples
+00:30.635  render           | Fra: 64 | Rendering 24 / 24 samples
+00:30.694  render           | Video append frame 64
+00:30.694  render           | Time: 00:00.45 (Saving: 00:00.00)
+00:30.694  render           | Rendering frame 65
+00:30.694  render           | Start rendering: Scene, ViewLayer
+00:30.694  render           | Engine: EEVEE
+00:30.697  render           | Fra: 65 | Rendering 1 / 24 samples
+00:31.092  render           | Fra: 65 | Rendering 24 / 24 samples
+00:31.153  render           | Video append frame 65
+00:31.153  render           | Time: 00:00.45 (Saving: 00:00.01)
+00:31.153  render           | Rendering frame 66
+00:31.153  render           | Start rendering: Scene, ViewLayer
+00:31.153  render           | Engine: EEVEE
+00:31.158  render           | Fra: 66 | Rendering 1 / 24 samples
+00:31.549  render           | Fra: 66 | Rendering 24 / 24 samples
+00:31.609  render           | Video append frame 66
+00:31.609  render           | Time: 00:00.45 (Saving: 00:00.00)
+00:31.609  render           | Rendering frame 67
+00:31.609  render           | Start rendering: Scene, ViewLayer
+00:31.609  render           | Engine: EEVEE
+00:31.613  render           | Fra: 67 | Rendering 1 / 24 samples
+00:32.005  render           | Fra: 67 | Rendering 24 / 24 samples
+00:32.064  render           | Video append frame 67
+00:32.064  render           | Time: 00:00.45 (Saving: 00:00.00)
+00:32.064  render           | Rendering frame 68
+00:32.064  render           | Start rendering: Scene, ViewLayer
+00:32.064  render           | Engine: EEVEE
+00:32.068  render           | Fra: 68 | Rendering 1 / 24 samples
+00:32.462  render           | Fra: 68 | Rendering 24 / 24 samples
+00:32.522  render           | Video append frame 68
+00:32.522  render           | Time: 00:00.45 (Saving: 00:00.00)
+00:32.522  render           | Rendering frame 69
+00:32.522  render           | Start rendering: Scene, ViewLayer
+00:32.522  render           | Engine: EEVEE
+00:32.527  render           | Fra: 69 | Rendering 1 / 24 samples
+00:32.923  render           | Fra: 69 | Rendering 24 / 24 samples
+00:32.981  render           | Video append frame 69
+00:32.981  render           | Time: 00:00.45 (Saving: 00:00.00)
+00:32.981  render           | Rendering frame 70
+00:32.981  render           | Start rendering: Scene, ViewLayer
+00:32.981  render           | Engine: EEVEE
+00:32.985  render           | Fra: 70 | Rendering 1 / 24 samples
+00:33.381  render           | Fra: 70 | Rendering 24 / 24 samples
+00:33.441  render           | Video append frame 70
+00:33.441  render           | Time: 00:00.45 (Saving: 00:00.00)
+00:33.441  render           | Rendering frame 71
+00:33.441  render           | Start rendering: Scene, ViewLayer
+00:33.441  render           | Engine: EEVEE
+00:33.445  render           | Fra: 71 | Rendering 1 / 24 samples
+00:33.844  render           | Fra: 71 | Rendering 24 / 24 samples
+00:33.902  render           | Video append frame 71
+00:33.902  render           | Time: 00:00.46 (Saving: 00:00.00)
+00:33.902  render           | Rendering frame 72
+00:33.902  render           | Start rendering: Scene, ViewLayer
+00:33.902  render           | Engine: EEVEE
+00:33.906  render           | Fra: 72 | Rendering 1 / 24 samples
+00:34.301  render           | Fra: 72 | Rendering 24 / 24 samples
+00:34.361  render           | Video append frame 72
+00:34.361  render           | Time: 00:00.45 (Saving: 00:00.00)
+00:34.361  render           | Rendering frame 73
+00:34.361  render           | Start rendering: Scene, ViewLayer
+00:34.361  render           | Engine: EEVEE
+00:34.365  render           | Fra: 73 | Rendering 1 / 24 samples
+00:34.760  render           | Fra: 73 | Rendering 24 / 24 samples
+00:34.820  render           | Video append frame 73
+00:34.820  render           | Time: 00:00.45 (Saving: 00:00.00)
+00:34.821  render           | Rendering frame 74
+00:34.821  render           | Start rendering: Scene, ViewLayer
+00:34.821  render           | Engine: EEVEE
+00:34.825  render           | Fra: 74 | Rendering 1 / 24 samples
+00:35.215  render           | Fra: 74 | Rendering 24 / 24 samples
+00:35.276  render           | Video append frame 74
+00:35.276  render           | Time: 00:00.45 (Saving: 00:00.00)
+00:35.276  render           | Rendering frame 75
+00:35.276  render           | Start rendering: Scene, ViewLayer
+00:35.276  render           | Engine: EEVEE
+00:35.280  render           | Fra: 75 | Rendering 1 / 24 samples
+00:35.673  render           | Fra: 75 | Rendering 24 / 24 samples
+00:35.733  render           | Video append frame 75
+00:35.733  render           | Time: 00:00.45 (Saving: 00:00.00)
+00:35.733  render           | Rendering frame 76
+00:35.733  render           | Start rendering: Scene, ViewLayer
+00:35.733  render           | Engine: EEVEE
+00:35.737  render           | Fra: 76 | Rendering 1 / 24 samples
+00:36.129  render           | Fra: 76 | Rendering 24 / 24 samples
+00:36.190  render           | Video append frame 76
+00:36.190  render           | Time: 00:00.45 (Saving: 00:00.00)
+00:36.190  render           | Rendering frame 77
+00:36.190  render           | Start rendering: Scene, ViewLayer
+00:36.190  render           | Engine: EEVEE
+00:36.195  render           | Fra: 77 | Rendering 1 / 24 samples
+00:36.589  render           | Fra: 77 | Rendering 24 / 24 samples
+00:36.650  render           | Video append frame 77
+00:36.650  render           | Time: 00:00.45 (Saving: 00:00.00)
+00:36.650  render           | Rendering frame 78
+00:36.650  render           | Start rendering: Scene, ViewLayer
+00:36.650  render           | Engine: EEVEE
+00:36.654  render           | Fra: 78 | Rendering 1 / 24 samples
+00:37.046  render           | Fra: 78 | Rendering 24 / 24 samples
+00:37.107  render           | Video append frame 78
+00:37.107  render           | Time: 00:00.45 (Saving: 00:00.00)
+00:37.107  render           | Rendering frame 79
+00:37.107  render           | Start rendering: Scene, ViewLayer
+00:37.107  render           | Engine: EEVEE
+00:37.111  render           | Fra: 79 | Rendering 1 / 24 samples
+00:37.504  render           | Fra: 79 | Rendering 24 / 24 samples
+00:37.564  render           | Video append frame 79
+00:37.564  render           | Time: 00:00.45 (Saving: 00:00.00)
+00:37.564  render           | Rendering frame 80
+00:37.564  render           | Start rendering: Scene, ViewLayer
+00:37.564  render           | Engine: EEVEE
+00:37.568  render           | Fra: 80 | Rendering 1 / 24 samples
+00:37.962  render           | Fra: 80 | Rendering 24 / 24 samples
+00:38.022  render           | Video append frame 80
+00:38.022  render           | Time: 00:00.45 (Saving: 00:00.00)
+00:38.022  render           | Rendering frame 81
+00:38.022  render           | Start rendering: Scene, ViewLayer
+00:38.022  render           | Engine: EEVEE
+00:38.025  render           | Fra: 81 | Rendering 1 / 24 samples
+00:38.421  render           | Fra: 81 | Rendering 24 / 24 samples
+00:38.481  render           | Video append frame 81
+00:38.481  render           | Time: 00:00.45 (Saving: 00:00.00)
+00:38.481  render           | Rendering frame 82
+00:38.481  render           | Start rendering: Scene, ViewLayer
+00:38.481  render           | Engine: EEVEE
+00:38.484  render           | Fra: 82 | Rendering 1 / 24 samples
+00:38.879  render           | Fra: 82 | Rendering 24 / 24 samples
+00:38.939  render           | Video append frame 82
+00:38.939  render           | Time: 00:00.45 (Saving: 00:00.00)
+00:38.939  render           | Rendering frame 83
+00:38.939  render           | Start rendering: Scene, ViewLayer
+00:38.939  render           | Engine: EEVEE
+00:38.943  render           | Fra: 83 | Rendering 1 / 24 samples
+00:39.338  render           | Fra: 83 | Rendering 24 / 24 samples
+00:39.398  render           | Video append frame 83
+00:39.398  render           | Time: 00:00.45 (Saving: 00:00.00)
+00:39.398  render           | Rendering frame 84
+00:39.398  render           | Start rendering: Scene, ViewLayer
+00:39.398  render           | Engine: EEVEE
+00:39.402  render           | Fra: 84 | Rendering 1 / 24 samples
+00:39.795  render           | Fra: 84 | Rendering 24 / 24 samples
+00:39.857  render           | Video append frame 84
+00:39.857  render           | Time: 00:00.45 (Saving: 00:00.00)
+00:39.857  render           | Rendering frame 85
+00:39.857  render           | Start rendering: Scene, ViewLayer
+00:39.857  render           | Engine: EEVEE
+00:39.861  render           | Fra: 85 | Rendering 1 / 24 samples
+00:40.256  render           | Fra: 85 | Rendering 24 / 24 samples
+00:40.316  render           | Video append frame 85
+00:40.316  render           | Time: 00:00.45 (Saving: 00:00.00)
+00:40.316  render           | Rendering frame 86
+00:40.316  render           | Start rendering: Scene, ViewLayer
+00:40.316  render           | Engine: EEVEE
+00:40.319  render           | Fra: 86 | Rendering 1 / 24 samples
+00:40.713  render           | Fra: 86 | Rendering 24 / 24 samples
+00:40.773  render           | Video append frame 86
+00:40.773  render           | Time: 00:00.45 (Saving: 00:00.00)
+00:40.773  render           | Rendering frame 87
+00:40.774  render           | Start rendering: Scene, ViewLayer
+00:40.774  render           | Engine: EEVEE
+00:40.777  render           | Fra: 87 | Rendering 1 / 24 samples
+00:41.175  render           | Fra: 87 | Rendering 24 / 24 samples
+00:41.235  render           | Video append frame 87
+00:41.235  render           | Time: 00:00.46 (Saving: 00:00.00)
+00:41.235  render           | Rendering frame 88
+00:41.235  render           | Start rendering: Scene, ViewLayer
+00:41.235  render           | Engine: EEVEE
+00:41.239  render           | Fra: 88 | Rendering 1 / 24 samples
+00:41.633  render           | Fra: 88 | Rendering 24 / 24 samples
+00:41.693  render           | Video append frame 88
+00:41.694  render           | Time: 00:00.45 (Saving: 00:00.00)
+00:41.694  render           | Rendering frame 89
+00:41.694  render           | Start rendering: Scene, ViewLayer
+00:41.694  render           | Engine: EEVEE
+00:41.697  render           | Fra: 89 | Rendering 1 / 24 samples
+00:42.092  render           | Fra: 89 | Rendering 24 / 24 samples
+00:42.151  render           | Video append frame 89
+00:42.151  render           | Time: 00:00.45 (Saving: 00:00.00)
+00:42.151  render           | Rendering frame 90
+00:42.151  render           | Start rendering: Scene, ViewLayer
+00:42.151  render           | Engine: EEVEE
+00:42.155  render           | Fra: 90 | Rendering 1 / 24 samples
+00:42.548  render           | Fra: 90 | Rendering 24 / 24 samples
+00:42.608  render           | Video append frame 90
+00:42.608  render           | Time: 00:00.45 (Saving: 00:00.00)
+00:42.608  render           | Rendering frame 91
+00:42.608  render           | Start rendering: Scene, ViewLayer
+00:42.608  render           | Engine: EEVEE
+00:42.612  render           | Fra: 91 | Rendering 1 / 24 samples
+00:43.005  render           | Fra: 91 | Rendering 24 / 24 samples
+00:43.064  render           | Video append frame 91
+00:43.064  render           | Time: 00:00.45 (Saving: 00:00.00)
+00:43.064  render           | Rendering frame 92
+00:43.064  render           | Start rendering: Scene, ViewLayer
+00:43.064  render           | Engine: EEVEE
+00:43.068  render           | Fra: 92 | Rendering 1 / 24 samples
+00:43.461  render           | Fra: 92 | Rendering 24 / 24 samples
+00:43.524  render           | Video append frame 92
+00:43.524  render           | Time: 00:00.45 (Saving: 00:00.01)
+00:43.524  render           | Rendering frame 93
+00:43.524  render           | Start rendering: Scene, ViewLayer
+00:43.524  render           | Engine: EEVEE
+00:43.528  render           | Fra: 93 | Rendering 1 / 24 samples
+00:43.923  render           | Fra: 93 | Rendering 24 / 24 samples
+00:43.983  render           | Video append frame 93
+00:43.983  render           | Time: 00:00.45 (Saving: 00:00.00)
+00:43.983  render           | Rendering frame 94
+00:43.984  render           | Start rendering: Scene, ViewLayer
+00:43.984  render           | Engine: EEVEE
+00:43.988  render           | Fra: 94 | Rendering 1 / 24 samples
+00:44.383  render           | Fra: 94 | Rendering 24 / 24 samples
+00:44.443  render           | Video append frame 94
+00:44.443  render           | Time: 00:00.45 (Saving: 00:00.00)
+00:44.443  render           | Rendering frame 95
+00:44.443  render           | Start rendering: Scene, ViewLayer
+00:44.443  render           | Engine: EEVEE
+00:44.447  render           | Fra: 95 | Rendering 1 / 24 samples
+00:44.863  render           | Fra: 95 | Rendering 24 / 24 samples
+00:44.925  render           | Video append frame 95
+00:44.925  render           | Time: 00:00.48 (Saving: 00:00.01)
+00:44.925  render           | Rendering frame 96
+00:44.925  render           | Start rendering: Scene, ViewLayer
+00:44.925  render           | Engine: EEVEE
+00:44.930  render           | Fra: 96 | Rendering 1 / 24 samples
+00:45.322  render           | Fra: 96 | Rendering 24 / 24 samples
+00:45.383  render           | Video append frame 96
+00:45.383  render           | Time: 00:00.45 (Saving: 00:00.00)
+00:45.383  render           | Rendering frame 97
+00:45.383  render           | Start rendering: Scene, ViewLayer
+00:45.383  render           | Engine: EEVEE
+00:45.387  render           | Fra: 97 | Rendering 1 / 24 samples
+00:45.778  render           | Fra: 97 | Rendering 24 / 24 samples
+00:45.840  render           | Video append frame 97
+00:45.840  render           | Time: 00:00.45 (Saving: 00:00.00)
+00:45.840  render           | Rendering frame 98
+00:45.840  render           | Start rendering: Scene, ViewLayer
+00:45.840  render           | Engine: EEVEE
+00:45.844  render           | Fra: 98 | Rendering 1 / 24 samples
+00:46.236  render           | Fra: 98 | Rendering 24 / 24 samples
+00:46.297  render           | Video append frame 98
+00:46.297  render           | Time: 00:00.45 (Saving: 00:00.00)
+00:46.297  render           | Rendering frame 99
+00:46.298  render           | Start rendering: Scene, ViewLayer
+00:46.298  render           | Engine: EEVEE
+00:46.301  render           | Fra: 99 | Rendering 1 / 24 samples
+00:46.697  render           | Fra: 99 | Rendering 24 / 24 samples
+00:46.761  render           | Video append frame 99
+00:46.761  render           | Time: 00:00.46 (Saving: 00:00.01)
+00:46.761  render           | Rendering frame 100
+00:46.761  render           | Start rendering: Scene, ViewLayer
+00:46.761  render           | Engine: EEVEE
+00:46.765  render           | Fra: 100 | Rendering 1 / 24 samples
+00:47.165  render           | Fra: 100 | Rendering 24 / 24 samples
+00:47.227  render           | Video append frame 100
+00:47.227  render           | Time: 00:00.46 (Saving: 00:00.01)
+00:47.227  render           | Rendering frame 101
+00:47.227  render           | Start rendering: Scene, ViewLayer
+00:47.227  render           | Engine: EEVEE
+00:47.231  render           | Fra: 101 | Rendering 1 / 24 samples
+00:47.629  render           | Fra: 101 | Rendering 24 / 24 samples
+00:47.690  render           | Video append frame 101
+00:47.690  render           | Time: 00:00.46 (Saving: 00:00.00)
+00:47.690  render           | Rendering frame 102
+00:47.690  render           | Start rendering: Scene, ViewLayer
+00:47.690  render           | Engine: EEVEE
+00:47.695  render           | Fra: 102 | Rendering 1 / 24 samples
+00:48.098  render           | Fra: 102 | Rendering 24 / 24 samples
+00:48.158  render           | Video append frame 102
+00:48.158  render           | Time: 00:00.46 (Saving: 00:00.00)
+00:48.158  render           | Rendering frame 103
+00:48.158  render           | Start rendering: Scene, ViewLayer
+00:48.158  render           | Engine: EEVEE
+00:48.162  render           | Fra: 103 | Rendering 1 / 24 samples
+00:48.565  render           | Fra: 103 | Rendering 24 / 24 samples
+00:48.625  render           | Video append frame 103
+00:48.625  render           | Time: 00:00.46 (Saving: 00:00.00)
+00:48.625  render           | Rendering frame 104
+00:48.625  render           | Start rendering: Scene, ViewLayer
+00:48.625  render           | Engine: EEVEE
+00:48.631  render           | Fra: 104 | Rendering 1 / 24 samples
+00:49.032  render           | Fra: 104 | Rendering 24 / 24 samples
+00:49.094  render           | Video append frame 104
+00:49.094  render           | Time: 00:00.46 (Saving: 00:00.01)
+00:49.094  render           | Rendering frame 105
+00:49.094  render           | Start rendering: Scene, ViewLayer
+00:49.094  render           | Engine: EEVEE
+00:49.098  render           | Fra: 105 | Rendering 1 / 24 samples
+00:49.498  render           | Fra: 105 | Rendering 24 / 24 samples
+00:49.559  render           | Video append frame 105
+00:49.559  render           | Time: 00:00.46 (Saving: 00:00.00)
+00:49.559  render           | Rendering frame 106
+00:49.559  render           | Start rendering: Scene, ViewLayer
+00:49.559  render           | Engine: EEVEE
+00:49.563  render           | Fra: 106 | Rendering 1 / 24 samples
+00:49.960  render           | Fra: 106 | Rendering 24 / 24 samples
+00:50.021  render           | Video append frame 106
+00:50.021  render           | Time: 00:00.46 (Saving: 00:00.00)
+00:50.021  render           | Rendering frame 107
+00:50.021  render           | Start rendering: Scene, ViewLayer
+00:50.021  render           | Engine: EEVEE
+00:50.025  render           | Fra: 107 | Rendering 1 / 24 samples
+00:50.419  render           | Fra: 107 | Rendering 24 / 24 samples
+00:50.480  render           | Video append frame 107
+00:50.480  render           | Time: 00:00.45 (Saving: 00:00.00)
+00:50.480  render           | Rendering frame 108
+00:50.480  render           | Start rendering: Scene, ViewLayer
+00:50.480  render           | Engine: EEVEE
+00:50.484  render           | Fra: 108 | Rendering 1 / 24 samples
+00:50.879  render           | Fra: 108 | Rendering 24 / 24 samples
+00:50.938  render           | Video append frame 108
+00:50.938  render           | Time: 00:00.45 (Saving: 00:00.00)
+00:50.938  render           | Rendering frame 109
+00:50.939  render           | Start rendering: Scene, ViewLayer
+00:50.939  render           | Engine: EEVEE
+00:50.942  render           | Fra: 109 | Rendering 1 / 24 samples
+00:51.336  render           | Fra: 109 | Rendering 24 / 24 samples
+00:51.397  render           | Video append frame 109
+00:51.397  render           | Time: 00:00.45 (Saving: 00:00.00)
+00:51.397  render           | Rendering frame 110
+00:51.397  render           | Start rendering: Scene, ViewLayer
+00:51.397  render           | Engine: EEVEE
+00:51.401  render           | Fra: 110 | Rendering 1 / 24 samples
+00:51.794  render           | Fra: 110 | Rendering 24 / 24 samples
+00:51.853  render           | Video append frame 110
+00:51.853  render           | Time: 00:00.45 (Saving: 00:00.00)
+00:51.853  render           | Rendering frame 111
+00:51.853  render           | Start rendering: Scene, ViewLayer
+00:51.853  render           | Engine: EEVEE
+00:51.857  render           | Fra: 111 | Rendering 1 / 24 samples
+00:52.248  render           | Fra: 111 | Rendering 24 / 24 samples
+00:52.309  render           | Video append frame 111
+00:52.309  render           | Time: 00:00.45 (Saving: 00:00.00)
+00:52.309  render           | Rendering frame 112
+00:52.309  render           | Start rendering: Scene, ViewLayer
+00:52.309  render           | Engine: EEVEE
+00:52.314  render           | Fra: 112 | Rendering 1 / 24 samples
+00:52.705  render           | Fra: 112 | Rendering 24 / 24 samples
+00:52.765  render           | Video append frame 112
+00:52.765  render           | Time: 00:00.45 (Saving: 00:00.00)
+00:52.765  render           | Rendering frame 113
+00:52.765  render           | Start rendering: Scene, ViewLayer
+00:52.765  render           | Engine: EEVEE
+00:52.768  render           | Fra: 113 | Rendering 1 / 24 samples
+00:53.161  render           | Fra: 113 | Rendering 24 / 24 samples
+00:53.222  render           | Video append frame 113
+00:53.222  render           | Time: 00:00.45 (Saving: 00:00.00)
+00:53.222  render           | Rendering frame 114
+00:53.222  render           | Start rendering: Scene, ViewLayer
+00:53.222  render           | Engine: EEVEE
+00:53.226  render           | Fra: 114 | Rendering 1 / 24 samples
+00:53.618  render           | Fra: 114 | Rendering 24 / 24 samples
+00:53.681  render           | Video append frame 114
+00:53.681  render           | Time: 00:00.45 (Saving: 00:00.01)
+00:53.681  render           | Rendering frame 115
+00:53.681  render           | Start rendering: Scene, ViewLayer
+00:53.681  render           | Engine: EEVEE
+00:53.686  render           | Fra: 115 | Rendering 1 / 24 samples
+00:54.075  render           | Fra: 115 | Rendering 24 / 24 samples
+00:54.135  render           | Video append frame 115
+00:54.135  render           | Time: 00:00.45 (Saving: 00:00.00)
+00:54.135  render           | Rendering frame 116
+00:54.135  render           | Start rendering: Scene, ViewLayer
+00:54.135  render           | Engine: EEVEE
+00:54.139  render           | Fra: 116 | Rendering 1 / 24 samples
+00:54.531  render           | Fra: 116 | Rendering 24 / 24 samples
+00:54.591  render           | Video append frame 116
+00:54.591  render           | Time: 00:00.45 (Saving: 00:00.00)
+00:54.591  render           | Rendering frame 117
+00:54.591  render           | Start rendering: Scene, ViewLayer
+00:54.591  render           | Engine: EEVEE
+00:54.595  render           | Fra: 117 | Rendering 1 / 24 samples
+00:54.988  render           | Fra: 117 | Rendering 24 / 24 samples
+00:55.049  render           | Video append frame 117
+00:55.049  render           | Time: 00:00.45 (Saving: 00:00.00)
+00:55.049  render           | Rendering frame 118
+00:55.049  render           | Start rendering: Scene, ViewLayer
+00:55.049  render           | Engine: EEVEE
+00:55.053  render           | Fra: 118 | Rendering 1 / 24 samples
+00:55.445  render           | Fra: 118 | Rendering 24 / 24 samples
+00:55.506  render           | Video append frame 118
+00:55.506  render           | Time: 00:00.45 (Saving: 00:00.00)
+00:55.506  render           | Rendering frame 119
+00:55.506  render           | Start rendering: Scene, ViewLayer
+00:55.506  render           | Engine: EEVEE
+00:55.510  render           | Fra: 119 | Rendering 1 / 24 samples
+00:55.905  render           | Fra: 119 | Rendering 24 / 24 samples
+00:55.964  render           | Video append frame 119
+00:55.964  render           | Time: 00:00.45 (Saving: 00:00.00)
+00:55.964  render           | Rendering frame 120
+00:55.964  render           | Start rendering: Scene, ViewLayer
+00:55.964  render           | Engine: EEVEE
+00:55.968  render           | Fra: 120 | Rendering 1 / 24 samples
+00:56.361  render           | Fra: 120 | Rendering 24 / 24 samples
+00:56.422  render           | Video append frame 120
+00:56.422  render           | Time: 00:00.45 (Saving: 00:00.00)
+00:56.422  render           | Rendering frame 121
+00:56.422  render           | Start rendering: Scene, ViewLayer
+00:56.422  render           | Engine: EEVEE
+00:56.426  render           | Fra: 121 | Rendering 1 / 24 samples
+00:56.816  render           | Fra: 121 | Rendering 24 / 24 samples
+00:56.877  render           | Video append frame 121
+00:56.877  render           | Time: 00:00.45 (Saving: 00:00.00)
+00:56.877  render           | Rendering frame 122
+00:56.877  render           | Start rendering: Scene, ViewLayer
+00:56.877  render           | Engine: EEVEE
+00:56.881  render           | Fra: 122 | Rendering 1 / 24 samples
+00:57.272  render           | Fra: 122 | Rendering 24 / 24 samples
+00:57.334  render           | Video append frame 122
+00:57.334  render           | Time: 00:00.45 (Saving: 00:00.01)
+00:57.334  render           | Rendering frame 123
+00:57.334  render           | Start rendering: Scene, ViewLayer
+00:57.334  render           | Engine: EEVEE
+00:57.338  render           | Fra: 123 | Rendering 1 / 24 samples
+00:57.732  render           | Fra: 123 | Rendering 24 / 24 samples
+00:57.793  render           | Video append frame 123
+00:57.793  render           | Time: 00:00.45 (Saving: 00:00.00)
+00:57.793  render           | Rendering frame 124
+00:57.793  render           | Start rendering: Scene, ViewLayer
+00:57.793  render           | Engine: EEVEE
+00:57.797  render           | Fra: 124 | Rendering 1 / 24 samples
+00:58.189  render           | Fra: 124 | Rendering 24 / 24 samples
+00:58.250  render           | Video append frame 124
+00:58.250  render           | Time: 00:00.45 (Saving: 00:00.00)
+00:58.251  render           | Rendering frame 125
+00:58.251  render           | Start rendering: Scene, ViewLayer
+00:58.251  render           | Engine: EEVEE
+00:58.254  render           | Fra: 125 | Rendering 1 / 24 samples
+00:58.647  render           | Fra: 125 | Rendering 24 / 24 samples
+00:58.707  render           | Video append frame 125
+00:58.707  render           | Time: 00:00.45 (Saving: 00:00.00)
+00:58.707  render           | Rendering frame 126
+00:58.707  render           | Start rendering: Scene, ViewLayer
+00:58.707  render           | Engine: EEVEE
+00:58.711  render           | Fra: 126 | Rendering 1 / 24 samples
+00:59.104  render           | Fra: 126 | Rendering 24 / 24 samples
+00:59.164  render           | Video append frame 126
+00:59.164  render           | Time: 00:00.45 (Saving: 00:00.00)
+00:59.164  render           | Rendering frame 127
+00:59.164  render           | Start rendering: Scene, ViewLayer
+00:59.164  render           | Engine: EEVEE
+00:59.168  render           | Fra: 127 | Rendering 1 / 24 samples
+00:59.559  render           | Fra: 127 | Rendering 24 / 24 samples
+00:59.620  render           | Video append frame 127
+00:59.621  render           | Time: 00:00.45 (Saving: 00:00.00)
+00:59.621  render           | Rendering frame 128
+00:59.621  render           | Start rendering: Scene, ViewLayer
+00:59.621  render           | Engine: EEVEE
+00:59.624  render           | Fra: 128 | Rendering 1 / 24 samples
+01:00.021  render           | Fra: 128 | Rendering 24 / 24 samples
+01:00.081  render           | Video append frame 128
+01:00.081  render           | Time: 00:00.46 (Saving: 00:00.00)
+01:00.081  render           | Rendering frame 129
+01:00.081  render           | Start rendering: Scene, ViewLayer
+01:00.081  render           | Engine: EEVEE
+01:00.085  render           | Fra: 129 | Rendering 1 / 24 samples
+01:00.477  render           | Fra: 129 | Rendering 24 / 24 samples
+01:00.538  render           | Video append frame 129
+01:00.538  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:00.538  render           | Rendering frame 130
+01:00.538  render           | Start rendering: Scene, ViewLayer
+01:00.538  render           | Engine: EEVEE
+01:00.542  render           | Fra: 130 | Rendering 1 / 24 samples
+01:00.934  render           | Fra: 130 | Rendering 24 / 24 samples
+01:00.995  render           | Video append frame 130
+01:00.995  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:00.995  render           | Rendering frame 131
+01:00.995  render           | Start rendering: Scene, ViewLayer
+01:00.995  render           | Engine: EEVEE
+01:00.999  render           | Fra: 131 | Rendering 1 / 24 samples
+01:01.395  render           | Fra: 131 | Rendering 24 / 24 samples
+01:01.454  render           | Video append frame 131
+01:01.454  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:01.454  render           | Rendering frame 132
+01:01.455  render           | Start rendering: Scene, ViewLayer
+01:01.455  render           | Engine: EEVEE
+01:01.459  render           | Fra: 132 | Rendering 1 / 24 samples
+01:01.853  render           | Fra: 132 | Rendering 24 / 24 samples
+01:01.913  render           | Video append frame 132
+01:01.913  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:01.913  render           | Rendering frame 133
+01:01.913  render           | Start rendering: Scene, ViewLayer
+01:01.913  render           | Engine: EEVEE
+01:01.917  render           | Fra: 133 | Rendering 1 / 24 samples
+01:02.310  render           | Fra: 133 | Rendering 24 / 24 samples
+01:02.369  render           | Video append frame 133
+01:02.369  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:02.369  render           | Rendering frame 134
+01:02.369  render           | Start rendering: Scene, ViewLayer
+01:02.369  render           | Engine: EEVEE
+01:02.373  render           | Fra: 134 | Rendering 1 / 24 samples
+01:02.766  render           | Fra: 134 | Rendering 24 / 24 samples
+01:02.827  render           | Video append frame 134
+01:02.827  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:02.827  render           | Rendering frame 135
+01:02.827  render           | Start rendering: Scene, ViewLayer
+01:02.827  render           | Engine: EEVEE
+01:02.832  render           | Fra: 135 | Rendering 1 / 24 samples
+01:03.227  render           | Fra: 135 | Rendering 24 / 24 samples
+01:03.287  render           | Video append frame 135
+01:03.287  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:03.287  render           | Rendering frame 136
+01:03.287  render           | Start rendering: Scene, ViewLayer
+01:03.287  render           | Engine: EEVEE
+01:03.291  render           | Fra: 136 | Rendering 1 / 24 samples
+01:03.685  render           | Fra: 136 | Rendering 24 / 24 samples
+01:03.745  render           | Video append frame 136
+01:03.745  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:03.745  render           | Rendering frame 137
+01:03.745  render           | Start rendering: Scene, ViewLayer
+01:03.745  render           | Engine: EEVEE
+01:03.749  render           | Fra: 137 | Rendering 1 / 24 samples
+01:04.146  render           | Fra: 137 | Rendering 24 / 24 samples
+01:04.205  render           | Video append frame 137
+01:04.205  render           | Time: 00:00.46 (Saving: 00:00.00)
+01:04.205  render           | Rendering frame 138
+01:04.205  render           | Start rendering: Scene, ViewLayer
+01:04.205  render           | Engine: EEVEE
+01:04.209  render           | Fra: 138 | Rendering 1 / 24 samples
+01:04.604  render           | Fra: 138 | Rendering 24 / 24 samples
+01:04.663  render           | Video append frame 138
+01:04.663  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:04.663  render           | Rendering frame 139
+01:04.663  render           | Start rendering: Scene, ViewLayer
+01:04.663  render           | Engine: EEVEE
+01:04.667  render           | Fra: 139 | Rendering 1 / 24 samples
+01:05.058  render           | Fra: 139 | Rendering 24 / 24 samples
+01:05.119  render           | Video append frame 139
+01:05.119  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:05.119  render           | Rendering frame 140
+01:05.119  render           | Start rendering: Scene, ViewLayer
+01:05.119  render           | Engine: EEVEE
+01:05.123  render           | Fra: 140 | Rendering 1 / 24 samples
+01:05.515  render           | Fra: 140 | Rendering 24 / 24 samples
+01:05.576  render           | Video append frame 140
+01:05.576  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:05.576  render           | Rendering frame 141
+01:05.576  render           | Start rendering: Scene, ViewLayer
+01:05.576  render           | Engine: EEVEE
+01:05.580  render           | Fra: 141 | Rendering 1 / 24 samples
+01:05.974  render           | Fra: 141 | Rendering 24 / 24 samples
+01:06.036  render           | Video append frame 141
+01:06.036  render           | Time: 00:00.46 (Saving: 00:00.01)
+01:06.036  render           | Rendering frame 142
+01:06.036  render           | Start rendering: Scene, ViewLayer
+01:06.036  render           | Engine: EEVEE
+01:06.041  render           | Fra: 142 | Rendering 1 / 24 samples
+01:06.437  render           | Fra: 142 | Rendering 24 / 24 samples
+01:06.497  render           | Video append frame 142
+01:06.497  render           | Time: 00:00.46 (Saving: 00:00.00)
+01:06.497  render           | Rendering frame 143
+01:06.497  render           | Start rendering: Scene, ViewLayer
+01:06.498  render           | Engine: EEVEE
+01:06.502  render           | Fra: 143 | Rendering 1 / 24 samples
+01:06.896  render           | Fra: 143 | Rendering 24 / 24 samples
+01:06.956  render           | Video append frame 143
+01:06.956  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:06.956  render           | Rendering frame 144
+01:06.956  render           | Start rendering: Scene, ViewLayer
+01:06.956  render           | Engine: EEVEE
+01:06.959  render           | Fra: 144 | Rendering 1 / 24 samples
+01:07.353  render           | Fra: 144 | Rendering 24 / 24 samples
+01:07.413  render           | Video append frame 144
+01:07.413  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:07.413  render           | Rendering frame 145
+01:07.413  render           | Start rendering: Scene, ViewLayer
+01:07.413  render           | Engine: EEVEE
+01:07.417  render           | Fra: 145 | Rendering 1 / 24 samples
+01:07.814  render           | Fra: 145 | Rendering 24 / 24 samples
+01:07.874  render           | Video append frame 145
+01:07.874  render           | Time: 00:00.46 (Saving: 00:00.00)
+01:07.874  render           | Rendering frame 146
+01:07.874  render           | Start rendering: Scene, ViewLayer
+01:07.874  render           | Engine: EEVEE
+01:07.878  render           | Fra: 146 | Rendering 1 / 24 samples
+01:08.274  render           | Fra: 146 | Rendering 24 / 24 samples
+01:08.334  render           | Video append frame 146
+01:08.334  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:08.334  render           | Rendering frame 147
+01:08.334  render           | Start rendering: Scene, ViewLayer
+01:08.334  render           | Engine: EEVEE
+01:08.338  render           | Fra: 147 | Rendering 1 / 24 samples
+01:08.732  render           | Fra: 147 | Rendering 24 / 24 samples
+01:08.793  render           | Video append frame 147
+01:08.793  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:08.793  render           | Rendering frame 148
+01:08.793  render           | Start rendering: Scene, ViewLayer
+01:08.793  render           | Engine: EEVEE
+01:08.797  render           | Fra: 148 | Rendering 1 / 24 samples
+01:09.194  render           | Fra: 148 | Rendering 24 / 24 samples
+01:09.254  render           | Video append frame 148
+01:09.254  render           | Time: 00:00.46 (Saving: 00:00.00)
+01:09.254  render           | Rendering frame 149
+01:09.254  render           | Start rendering: Scene, ViewLayer
+01:09.254  render           | Engine: EEVEE
+01:09.257  render           | Fra: 149 | Rendering 1 / 24 samples
+01:09.653  render           | Fra: 149 | Rendering 24 / 24 samples
+01:09.713  render           | Video append frame 149
+01:09.713  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:09.713  render           | Rendering frame 150
+01:09.713  render           | Start rendering: Scene, ViewLayer
+01:09.713  render           | Engine: EEVEE
+01:09.717  render           | Fra: 150 | Rendering 1 / 24 samples
+01:10.114  render           | Fra: 150 | Rendering 24 / 24 samples
+01:10.174  render           | Video append frame 150
+01:10.174  render           | Time: 00:00.46 (Saving: 00:00.00)
+01:10.174  render           | Rendering frame 151
+01:10.174  render           | Start rendering: Scene, ViewLayer
+01:10.174  render           | Engine: EEVEE
+01:10.178  render           | Fra: 151 | Rendering 1 / 24 samples
+01:10.571  render           | Fra: 151 | Rendering 24 / 24 samples
+01:10.632  render           | Video append frame 151
+01:10.632  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:10.632  render           | Rendering frame 152
+01:10.632  render           | Start rendering: Scene, ViewLayer
+01:10.632  render           | Engine: EEVEE
+01:10.636  render           | Fra: 152 | Rendering 1 / 24 samples
+01:11.028  render           | Fra: 152 | Rendering 24 / 24 samples
+01:11.088  render           | Video append frame 152
+01:11.088  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:11.088  render           | Rendering frame 153
+01:11.088  render           | Start rendering: Scene, ViewLayer
+01:11.088  render           | Engine: EEVEE
+01:11.092  render           | Fra: 153 | Rendering 1 / 24 samples
+01:11.484  render           | Fra: 153 | Rendering 24 / 24 samples
+01:11.544  render           | Video append frame 153
+01:11.544  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:11.544  render           | Rendering frame 154
+01:11.544  render           | Start rendering: Scene, ViewLayer
+01:11.544  render           | Engine: EEVEE
+01:11.548  render           | Fra: 154 | Rendering 1 / 24 samples
+01:11.940  render           | Fra: 154 | Rendering 24 / 24 samples
+01:12.000  render           | Video append frame 154
+01:12.000  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:12.000  render           | Rendering frame 155
+01:12.000  render           | Start rendering: Scene, ViewLayer
+01:12.000  render           | Engine: EEVEE
+01:12.004  render           | Fra: 155 | Rendering 1 / 24 samples
+01:12.400  render           | Fra: 155 | Rendering 24 / 24 samples
+01:12.460  render           | Video append frame 155
+01:12.460  render           | Time: 00:00.46 (Saving: 00:00.00)
+01:12.460  render           | Rendering frame 156
+01:12.460  render           | Start rendering: Scene, ViewLayer
+01:12.460  render           | Engine: EEVEE
+01:12.464  render           | Fra: 156 | Rendering 1 / 24 samples
+01:12.859  render           | Fra: 156 | Rendering 24 / 24 samples
+01:12.919  render           | Video append frame 156
+01:12.919  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:12.919  render           | Rendering frame 157
+01:12.919  render           | Start rendering: Scene, ViewLayer
+01:12.919  render           | Engine: EEVEE
+01:12.923  render           | Fra: 157 | Rendering 1 / 24 samples
+01:13.318  render           | Fra: 157 | Rendering 24 / 24 samples
+01:13.379  render           | Video append frame 157
+01:13.379  render           | Time: 00:00.46 (Saving: 00:00.00)
+01:13.379  render           | Rendering frame 158
+01:13.379  render           | Start rendering: Scene, ViewLayer
+01:13.379  render           | Engine: EEVEE
+01:13.383  render           | Fra: 158 | Rendering 1 / 24 samples
+01:13.775  render           | Fra: 158 | Rendering 24 / 24 samples
+01:13.835  render           | Video append frame 158
+01:13.835  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:13.835  render           | Rendering frame 159
+01:13.835  render           | Start rendering: Scene, ViewLayer
+01:13.835  render           | Engine: EEVEE
+01:13.839  render           | Fra: 159 | Rendering 1 / 24 samples
+01:14.235  render           | Fra: 159 | Rendering 24 / 24 samples
+01:14.296  render           | Video append frame 159
+01:14.296  render           | Time: 00:00.46 (Saving: 00:00.00)
+01:14.296  render           | Rendering frame 160
+01:14.296  render           | Start rendering: Scene, ViewLayer
+01:14.296  render           | Engine: EEVEE
+01:14.300  render           | Fra: 160 | Rendering 1 / 24 samples
+01:14.693  render           | Fra: 160 | Rendering 24 / 24 samples
+01:14.754  render           | Video append frame 160
+01:14.755  render           | Time: 00:00.45 (Saving: 00:00.01)
+01:14.755  render           | Rendering frame 161
+01:14.755  render           | Start rendering: Scene, ViewLayer
+01:14.755  render           | Engine: EEVEE
+01:14.759  render           | Fra: 161 | Rendering 1 / 24 samples
+01:15.152  render           | Fra: 161 | Rendering 24 / 24 samples
+01:15.213  render           | Video append frame 161
+01:15.214  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:15.214  render           | Rendering frame 162
+01:15.214  render           | Start rendering: Scene, ViewLayer
+01:15.214  render           | Engine: EEVEE
+01:15.218  render           | Fra: 162 | Rendering 1 / 24 samples
+01:15.612  render           | Fra: 162 | Rendering 24 / 24 samples
+01:15.670  render           | Video append frame 162
+01:15.670  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:15.670  render           | Rendering frame 163
+01:15.670  render           | Start rendering: Scene, ViewLayer
+01:15.670  render           | Engine: EEVEE
+01:15.674  render           | Fra: 163 | Rendering 1 / 24 samples
+01:16.068  render           | Fra: 163 | Rendering 24 / 24 samples
+01:16.128  render           | Video append frame 163
+01:16.128  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:16.128  render           | Rendering frame 164
+01:16.128  render           | Start rendering: Scene, ViewLayer
+01:16.128  render           | Engine: EEVEE
+01:16.132  render           | Fra: 164 | Rendering 1 / 24 samples
+01:16.523  render           | Fra: 164 | Rendering 24 / 24 samples
+01:16.586  render           | Video append frame 164
+01:16.586  render           | Time: 00:00.45 (Saving: 00:00.01)
+01:16.586  render           | Rendering frame 165
+01:16.586  render           | Start rendering: Scene, ViewLayer
+01:16.586  render           | Engine: EEVEE
+01:16.590  render           | Fra: 165 | Rendering 1 / 24 samples
+01:16.983  render           | Fra: 165 | Rendering 24 / 24 samples
+01:17.042  render           | Video append frame 165
+01:17.042  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:17.042  render           | Rendering frame 166
+01:17.042  render           | Start rendering: Scene, ViewLayer
+01:17.042  render           | Engine: EEVEE
+01:17.047  render           | Fra: 166 | Rendering 1 / 24 samples
+01:17.439  render           | Fra: 166 | Rendering 24 / 24 samples
+01:17.497  render           | Video append frame 166
+01:17.498  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:17.498  render           | Rendering frame 167
+01:17.498  render           | Start rendering: Scene, ViewLayer
+01:17.498  render           | Engine: EEVEE
+01:17.501  render           | Fra: 167 | Rendering 1 / 24 samples
+01:17.896  render           | Fra: 167 | Rendering 24 / 24 samples
+01:17.956  render           | Video append frame 167
+01:17.956  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:17.956  render           | Rendering frame 168
+01:17.956  render           | Start rendering: Scene, ViewLayer
+01:17.956  render           | Engine: EEVEE
+01:17.960  render           | Fra: 168 | Rendering 1 / 24 samples
+01:18.352  render           | Fra: 168 | Rendering 24 / 24 samples
+01:18.411  render           | Video append frame 168
+01:18.411  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:18.411  render           | Rendering frame 169
+01:18.411  render           | Start rendering: Scene, ViewLayer
+01:18.411  render           | Engine: EEVEE
+01:18.415  render           | Fra: 169 | Rendering 1 / 24 samples
+01:18.808  render           | Fra: 169 | Rendering 24 / 24 samples
+01:18.869  render           | Video append frame 169
+01:18.869  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:18.869  render           | Rendering frame 170
+01:18.869  render           | Start rendering: Scene, ViewLayer
+01:18.869  render           | Engine: EEVEE
+01:18.873  render           | Fra: 170 | Rendering 1 / 24 samples
+01:19.266  render           | Fra: 170 | Rendering 24 / 24 samples
+01:19.326  render           | Video append frame 170
+01:19.326  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:19.326  render           | Rendering frame 171
+01:19.326  render           | Start rendering: Scene, ViewLayer
+01:19.326  render           | Engine: EEVEE
+01:19.330  render           | Fra: 171 | Rendering 1 / 24 samples
+01:19.721  render           | Fra: 171 | Rendering 24 / 24 samples
+01:19.782  render           | Video append frame 171
+01:19.782  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:19.782  render           | Rendering frame 172
+01:19.782  render           | Start rendering: Scene, ViewLayer
+01:19.782  render           | Engine: EEVEE
+01:19.786  render           | Fra: 172 | Rendering 1 / 24 samples
+01:20.177  render           | Fra: 172 | Rendering 24 / 24 samples
+01:20.237  render           | Video append frame 172
+01:20.237  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:20.237  render           | Rendering frame 173
+01:20.237  render           | Start rendering: Scene, ViewLayer
+01:20.237  render           | Engine: EEVEE
+01:20.241  render           | Fra: 173 | Rendering 1 / 24 samples
+01:20.637  render           | Fra: 173 | Rendering 24 / 24 samples
+01:20.698  render           | Video append frame 173
+01:20.698  render           | Time: 00:00.46 (Saving: 00:00.00)
+01:20.698  render           | Rendering frame 174
+01:20.698  render           | Start rendering: Scene, ViewLayer
+01:20.698  render           | Engine: EEVEE
+01:20.702  render           | Fra: 174 | Rendering 1 / 24 samples
+01:21.092  render           | Fra: 174 | Rendering 24 / 24 samples
+01:21.154  render           | Video append frame 174
+01:21.154  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:21.154  render           | Rendering frame 175
+01:21.154  render           | Start rendering: Scene, ViewLayer
+01:21.154  render           | Engine: EEVEE
+01:21.158  render           | Fra: 175 | Rendering 1 / 24 samples
+01:21.550  render           | Fra: 175 | Rendering 24 / 24 samples
+01:21.612  render           | Video append frame 175
+01:21.612  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:21.612  render           | Rendering frame 176
+01:21.612  render           | Start rendering: Scene, ViewLayer
+01:21.612  render           | Engine: EEVEE
+01:21.616  render           | Fra: 176 | Rendering 1 / 24 samples
+01:22.008  render           | Fra: 176 | Rendering 24 / 24 samples
+01:22.068  render           | Video append frame 176
+01:22.068  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:22.068  render           | Rendering frame 177
+01:22.068  render           | Start rendering: Scene, ViewLayer
+01:22.068  render           | Engine: EEVEE
+01:22.072  render           | Fra: 177 | Rendering 1 / 24 samples
+01:22.465  render           | Fra: 177 | Rendering 24 / 24 samples
+01:22.526  render           | Video append frame 177
+01:22.526  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:22.526  render           | Rendering frame 178
+01:22.526  render           | Start rendering: Scene, ViewLayer
+01:22.526  render           | Engine: EEVEE
+01:22.530  render           | Fra: 178 | Rendering 1 / 24 samples
+01:22.920  render           | Fra: 178 | Rendering 24 / 24 samples
+01:22.980  render           | Video append frame 178
+01:22.980  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:22.980  render           | Rendering frame 179
+01:22.980  render           | Start rendering: Scene, ViewLayer
+01:22.980  render           | Engine: EEVEE
+01:22.984  render           | Fra: 179 | Rendering 1 / 24 samples
+01:23.375  render           | Fra: 179 | Rendering 24 / 24 samples
+01:23.435  render           | Video append frame 179
+01:23.435  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:23.435  render           | Rendering frame 180
+01:23.435  render           | Start rendering: Scene, ViewLayer
+01:23.435  render           | Engine: EEVEE
+01:23.439  render           | Fra: 180 | Rendering 1 / 24 samples
+01:23.831  render           | Fra: 180 | Rendering 24 / 24 samples
+01:23.891  render           | Video append frame 180
+01:23.891  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:23.891  render           | Rendering frame 181
+01:23.891  render           | Start rendering: Scene, ViewLayer
+01:23.891  render           | Engine: EEVEE
+01:23.895  render           | Fra: 181 | Rendering 1 / 24 samples
+01:24.288  render           | Fra: 181 | Rendering 24 / 24 samples
+01:24.348  render           | Video append frame 181
+01:24.348  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:24.348  render           | Rendering frame 182
+01:24.348  render           | Start rendering: Scene, ViewLayer
+01:24.348  render           | Engine: EEVEE
+01:24.352  render           | Fra: 182 | Rendering 1 / 24 samples
+01:24.742  render           | Fra: 182 | Rendering 24 / 24 samples
+01:24.803  render           | Video append frame 182
+01:24.803  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:24.803  render           | Rendering frame 183
+01:24.803  render           | Start rendering: Scene, ViewLayer
+01:24.803  render           | Engine: EEVEE
+01:24.807  render           | Fra: 183 | Rendering 1 / 24 samples
+01:25.200  render           | Fra: 183 | Rendering 24 / 24 samples
+01:25.261  render           | Video append frame 183
+01:25.261  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:25.261  render           | Rendering frame 184
+01:25.261  render           | Start rendering: Scene, ViewLayer
+01:25.261  render           | Engine: EEVEE
+01:25.265  render           | Fra: 184 | Rendering 1 / 24 samples
+01:25.658  render           | Fra: 184 | Rendering 24 / 24 samples
+01:25.717  render           | Video append frame 184
+01:25.717  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:25.717  render           | Rendering frame 185
+01:25.717  render           | Start rendering: Scene, ViewLayer
+01:25.717  render           | Engine: EEVEE
+01:25.721  render           | Fra: 185 | Rendering 1 / 24 samples
+01:26.116  render           | Fra: 185 | Rendering 24 / 24 samples
+01:26.176  render           | Video append frame 185
+01:26.176  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:26.176  render           | Rendering frame 186
+01:26.176  render           | Start rendering: Scene, ViewLayer
+01:26.176  render           | Engine: EEVEE
+01:26.180  render           | Fra: 186 | Rendering 1 / 24 samples
+01:26.572  render           | Fra: 186 | Rendering 24 / 24 samples
+01:26.633  render           | Video append frame 186
+01:26.633  render           | Time: 00:00.45 (Saving: 00:00.01)
+01:26.633  render           | Rendering frame 187
+01:26.633  render           | Start rendering: Scene, ViewLayer
+01:26.633  render           | Engine: EEVEE
+01:26.637  render           | Fra: 187 | Rendering 1 / 24 samples
+01:27.027  render           | Fra: 187 | Rendering 24 / 24 samples
+01:27.087  render           | Video append frame 187
+01:27.087  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:27.087  render           | Rendering frame 188
+01:27.087  render           | Start rendering: Scene, ViewLayer
+01:27.087  render           | Engine: EEVEE
+01:27.091  render           | Fra: 188 | Rendering 1 / 24 samples
+01:27.481  render           | Fra: 188 | Rendering 24 / 24 samples
+01:27.541  render           | Video append frame 188
+01:27.541  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:27.541  render           | Rendering frame 189
+01:27.541  render           | Start rendering: Scene, ViewLayer
+01:27.541  render           | Engine: EEVEE
+01:27.545  render           | Fra: 189 | Rendering 1 / 24 samples
+01:27.938  render           | Fra: 189 | Rendering 24 / 24 samples
+01:27.999  render           | Video append frame 189
+01:27.999  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:27.999  render           | Rendering frame 190
+01:27.999  render           | Start rendering: Scene, ViewLayer
+01:27.999  render           | Engine: EEVEE
+01:28.003  render           | Fra: 190 | Rendering 1 / 24 samples
+01:28.394  render           | Fra: 190 | Rendering 24 / 24 samples
+01:28.453  render           | Video append frame 190
+01:28.453  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:28.453  render           | Rendering frame 191
+01:28.453  render           | Start rendering: Scene, ViewLayer
+01:28.453  render           | Engine: EEVEE
+01:28.457  render           | Fra: 191 | Rendering 1 / 24 samples
+01:28.847  render           | Fra: 191 | Rendering 24 / 24 samples
+01:28.908  render           | Video append frame 191
+01:28.908  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:28.908  render           | Rendering frame 192
+01:28.908  render           | Start rendering: Scene, ViewLayer
+01:28.908  render           | Engine: EEVEE
+01:28.912  render           | Fra: 192 | Rendering 1 / 24 samples
+01:29.304  render           | Fra: 192 | Rendering 24 / 24 samples
+01:29.365  render           | Video append frame 192
+01:29.365  render           | Time: 00:00.45 (Saving: 00:00.01)
+01:29.365  render           | Rendering frame 193
+01:29.365  render           | Start rendering: Scene, ViewLayer
+01:29.365  render           | Engine: EEVEE
+01:29.369  render           | Fra: 193 | Rendering 1 / 24 samples
+01:29.761  render           | Fra: 193 | Rendering 24 / 24 samples
+01:29.823  render           | Video append frame 193
+01:29.823  render           | Time: 00:00.45 (Saving: 00:00.01)
+01:29.823  render           | Rendering frame 194
+01:29.823  render           | Start rendering: Scene, ViewLayer
+01:29.823  render           | Engine: EEVEE
+01:29.828  render           | Fra: 194 | Rendering 1 / 24 samples
+01:30.224  render           | Fra: 194 | Rendering 24 / 24 samples
+01:30.285  render           | Video append frame 194
+01:30.285  render           | Time: 00:00.46 (Saving: 00:00.00)
+01:30.285  render           | Rendering frame 195
+01:30.285  render           | Start rendering: Scene, ViewLayer
+01:30.285  render           | Engine: EEVEE
+01:30.289  render           | Fra: 195 | Rendering 1 / 24 samples
+01:30.682  render           | Fra: 195 | Rendering 24 / 24 samples
+01:30.741  render           | Video append frame 195
+01:30.741  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:30.741  render           | Rendering frame 196
+01:30.741  render           | Start rendering: Scene, ViewLayer
+01:30.741  render           | Engine: EEVEE
+01:30.745  render           | Fra: 196 | Rendering 1 / 24 samples
+01:31.136  render           | Fra: 196 | Rendering 24 / 24 samples
+01:31.196  render           | Video append frame 196
+01:31.196  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:31.196  render           | Rendering frame 197
+01:31.196  render           | Start rendering: Scene, ViewLayer
+01:31.196  render           | Engine: EEVEE
+01:31.200  render           | Fra: 197 | Rendering 1 / 24 samples
+01:31.593  render           | Fra: 197 | Rendering 24 / 24 samples
+01:31.652  render           | Video append frame 197
+01:31.652  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:31.652  render           | Rendering frame 198
+01:31.652  render           | Start rendering: Scene, ViewLayer
+01:31.652  render           | Engine: EEVEE
+01:31.656  render           | Fra: 198 | Rendering 1 / 24 samples
+01:32.047  render           | Fra: 198 | Rendering 24 / 24 samples
+01:32.108  render           | Video append frame 198
+01:32.108  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:32.108  render           | Rendering frame 199
+01:32.108  render           | Start rendering: Scene, ViewLayer
+01:32.108  render           | Engine: EEVEE
+01:32.112  render           | Fra: 199 | Rendering 1 / 24 samples
+01:32.504  render           | Fra: 199 | Rendering 24 / 24 samples
+01:32.566  render           | Video append frame 199
+01:32.566  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:32.566  render           | Rendering frame 200
+01:32.566  render           | Start rendering: Scene, ViewLayer
+01:32.566  render           | Engine: EEVEE
+01:32.570  render           | Fra: 200 | Rendering 1 / 24 samples
+01:32.964  render           | Fra: 200 | Rendering 24 / 24 samples
+01:33.023  render           | Video append frame 200
+01:33.023  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:33.023  render           | Rendering frame 201
+01:33.023  render           | Start rendering: Scene, ViewLayer
+01:33.023  render           | Engine: EEVEE
+01:33.026  render           | Fra: 201 | Rendering 1 / 24 samples
+01:33.419  render           | Fra: 201 | Rendering 24 / 24 samples
+01:33.480  render           | Video append frame 201
+01:33.480  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:33.480  render           | Rendering frame 202
+01:33.480  render           | Start rendering: Scene, ViewLayer
+01:33.480  render           | Engine: EEVEE
+01:33.484  render           | Fra: 202 | Rendering 1 / 24 samples
+01:33.877  render           | Fra: 202 | Rendering 24 / 24 samples
+01:33.935  render           | Video append frame 202
+01:33.935  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:33.935  render           | Rendering frame 203
+01:33.935  render           | Start rendering: Scene, ViewLayer
+01:33.935  render           | Engine: EEVEE
+01:33.939  render           | Fra: 203 | Rendering 1 / 24 samples
+01:34.330  render           | Fra: 203 | Rendering 24 / 24 samples
+01:34.391  render           | Video append frame 203
+01:34.391  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:34.391  render           | Rendering frame 204
+01:34.391  render           | Start rendering: Scene, ViewLayer
+01:34.391  render           | Engine: EEVEE
+01:34.395  render           | Fra: 204 | Rendering 1 / 24 samples
+01:34.786  render           | Fra: 204 | Rendering 24 / 24 samples
+01:34.848  render           | Video append frame 204
+01:34.848  render           | Time: 00:00.45 (Saving: 00:00.01)
+01:34.848  render           | Rendering frame 205
+01:34.848  render           | Start rendering: Scene, ViewLayer
+01:34.848  render           | Engine: EEVEE
+01:34.852  render           | Fra: 205 | Rendering 1 / 24 samples
+01:35.244  render           | Fra: 205 | Rendering 24 / 24 samples
+01:35.305  render           | Video append frame 205
+01:35.305  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:35.305  render           | Rendering frame 206
+01:35.305  render           | Start rendering: Scene, ViewLayer
+01:35.305  render           | Engine: EEVEE
+01:35.308  render           | Fra: 206 | Rendering 1 / 24 samples
+01:35.700  render           | Fra: 206 | Rendering 24 / 24 samples
+01:35.761  render           | Video append frame 206
+01:35.761  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:35.761  render           | Rendering frame 207
+01:35.761  render           | Start rendering: Scene, ViewLayer
+01:35.761  render           | Engine: EEVEE
+01:35.765  render           | Fra: 207 | Rendering 1 / 24 samples
+01:36.156  render           | Fra: 207 | Rendering 24 / 24 samples
+01:36.218  render           | Video append frame 207
+01:36.218  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:36.218  render           | Rendering frame 208
+01:36.218  render           | Start rendering: Scene, ViewLayer
+01:36.218  render           | Engine: EEVEE
+01:36.222  render           | Fra: 208 | Rendering 1 / 24 samples
+01:36.612  render           | Fra: 208 | Rendering 24 / 24 samples
+01:36.672  render           | Video append frame 208
+01:36.672  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:36.672  render           | Rendering frame 209
+01:36.672  render           | Start rendering: Scene, ViewLayer
+01:36.672  render           | Engine: EEVEE
+01:36.676  render           | Fra: 209 | Rendering 1 / 24 samples
+01:37.069  render           | Fra: 209 | Rendering 24 / 24 samples
+01:37.132  render           | Video append frame 209
+01:37.132  render           | Time: 00:00.46 (Saving: 00:00.01)
+01:37.132  render           | Rendering frame 210
+01:37.132  render           | Start rendering: Scene, ViewLayer
+01:37.132  render           | Engine: EEVEE
+01:37.136  render           | Fra: 210 | Rendering 1 / 24 samples
+01:37.527  render           | Fra: 210 | Rendering 24 / 24 samples
+01:37.587  render           | Video append frame 210
+01:37.587  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:37.587  render           | Rendering frame 211
+01:37.587  render           | Start rendering: Scene, ViewLayer
+01:37.587  render           | Engine: EEVEE
+01:37.591  render           | Fra: 211 | Rendering 1 / 24 samples
+01:37.982  render           | Fra: 211 | Rendering 24 / 24 samples
+01:38.043  render           | Video append frame 211
+01:38.043  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:38.043  render           | Rendering frame 212
+01:38.043  render           | Start rendering: Scene, ViewLayer
+01:38.043  render           | Engine: EEVEE
+01:38.046  render           | Fra: 212 | Rendering 1 / 24 samples
+01:38.437  render           | Fra: 212 | Rendering 24 / 24 samples
+01:38.497  render           | Video append frame 212
+01:38.497  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:38.497  render           | Rendering frame 213
+01:38.497  render           | Start rendering: Scene, ViewLayer
+01:38.497  render           | Engine: EEVEE
+01:38.501  render           | Fra: 213 | Rendering 1 / 24 samples
+01:38.893  render           | Fra: 213 | Rendering 24 / 24 samples
+01:38.952  render           | Video append frame 213
+01:38.952  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:38.952  render           | Rendering frame 214
+01:38.952  render           | Start rendering: Scene, ViewLayer
+01:38.952  render           | Engine: EEVEE
+01:38.956  render           | Fra: 214 | Rendering 1 / 24 samples
+01:39.347  render           | Fra: 214 | Rendering 24 / 24 samples
+01:39.407  render           | Video append frame 214
+01:39.407  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:39.407  render           | Rendering frame 215
+01:39.407  render           | Start rendering: Scene, ViewLayer
+01:39.407  render           | Engine: EEVEE
+01:39.410  render           | Fra: 215 | Rendering 1 / 24 samples
+01:39.802  render           | Fra: 215 | Rendering 24 / 24 samples
+01:39.863  render           | Video append frame 215
+01:39.863  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:39.863  render           | Rendering frame 216
+01:39.863  render           | Start rendering: Scene, ViewLayer
+01:39.863  render           | Engine: EEVEE
+01:39.866  render           | Fra: 216 | Rendering 1 / 24 samples
+01:40.263  render           | Fra: 216 | Rendering 24 / 24 samples
+01:40.324  render           | Video append frame 216
+01:40.324  render           | Time: 00:00.46 (Saving: 00:00.00)
+01:40.324  render           | Rendering frame 217
+01:40.324  render           | Start rendering: Scene, ViewLayer
+01:40.324  render           | Engine: EEVEE
+01:40.327  render           | Fra: 217 | Rendering 1 / 24 samples
+01:40.719  render           | Fra: 217 | Rendering 24 / 24 samples
+01:40.779  render           | Video append frame 217
+01:40.779  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:40.779  render           | Rendering frame 218
+01:40.779  render           | Start rendering: Scene, ViewLayer
+01:40.779  render           | Engine: EEVEE
+01:40.783  render           | Fra: 218 | Rendering 1 / 24 samples
+01:41.174  render           | Fra: 218 | Rendering 24 / 24 samples
+01:41.235  render           | Video append frame 218
+01:41.235  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:41.235  render           | Rendering frame 219
+01:41.235  render           | Start rendering: Scene, ViewLayer
+01:41.235  render           | Engine: EEVEE
+01:41.239  render           | Fra: 219 | Rendering 1 / 24 samples
+01:41.632  render           | Fra: 219 | Rendering 24 / 24 samples
+01:41.691  render           | Video append frame 219
+01:41.691  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:41.691  render           | Rendering frame 220
+01:41.691  render           | Start rendering: Scene, ViewLayer
+01:41.691  render           | Engine: EEVEE
+01:41.695  render           | Fra: 220 | Rendering 1 / 24 samples
+01:42.084  render           | Fra: 220 | Rendering 24 / 24 samples
+01:42.144  render           | Video append frame 220
+01:42.144  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:42.144  render           | Rendering frame 221
+01:42.144  render           | Start rendering: Scene, ViewLayer
+01:42.144  render           | Engine: EEVEE
+01:42.148  render           | Fra: 221 | Rendering 1 / 24 samples
+01:42.541  render           | Fra: 221 | Rendering 24 / 24 samples
+01:42.600  render           | Video append frame 221
+01:42.600  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:42.600  render           | Rendering frame 222
+01:42.600  render           | Start rendering: Scene, ViewLayer
+01:42.600  render           | Engine: EEVEE
+01:42.603  render           | Fra: 222 | Rendering 1 / 24 samples
+01:42.994  render           | Fra: 222 | Rendering 24 / 24 samples
+01:43.053  render           | Video append frame 222
+01:43.053  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:43.053  render           | Rendering frame 223
+01:43.053  render           | Start rendering: Scene, ViewLayer
+01:43.053  render           | Engine: EEVEE
+01:43.057  render           | Fra: 223 | Rendering 1 / 24 samples
+01:43.448  render           | Fra: 223 | Rendering 24 / 24 samples
+01:43.510  render           | Video append frame 223
+01:43.510  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:43.510  render           | Rendering frame 224
+01:43.510  render           | Start rendering: Scene, ViewLayer
+01:43.510  render           | Engine: EEVEE
+01:43.514  render           | Fra: 224 | Rendering 1 / 24 samples
+01:43.905  render           | Fra: 224 | Rendering 24 / 24 samples
+01:43.965  render           | Video append frame 224
+01:43.966  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:43.966  render           | Rendering frame 225
+01:43.966  render           | Start rendering: Scene, ViewLayer
+01:43.966  render           | Engine: EEVEE
+01:43.970  render           | Fra: 225 | Rendering 1 / 24 samples
+01:44.361  render           | Fra: 225 | Rendering 24 / 24 samples
+01:44.421  render           | Video append frame 225
+01:44.421  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:44.421  render           | Rendering frame 226
+01:44.421  render           | Start rendering: Scene, ViewLayer
+01:44.421  render           | Engine: EEVEE
+01:44.425  render           | Fra: 226 | Rendering 1 / 24 samples
+01:44.816  render           | Fra: 226 | Rendering 24 / 24 samples
+01:44.877  render           | Video append frame 226
+01:44.877  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:44.877  render           | Rendering frame 227
+01:44.877  render           | Start rendering: Scene, ViewLayer
+01:44.877  render           | Engine: EEVEE
+01:44.881  render           | Fra: 227 | Rendering 1 / 24 samples
+01:45.275  render           | Fra: 227 | Rendering 24 / 24 samples
+01:45.335  render           | Video append frame 227
+01:45.335  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:45.335  render           | Rendering frame 228
+01:45.335  render           | Start rendering: Scene, ViewLayer
+01:45.335  render           | Engine: EEVEE
+01:45.339  render           | Fra: 228 | Rendering 1 / 24 samples
+01:45.729  render           | Fra: 228 | Rendering 24 / 24 samples
+01:45.789  render           | Video append frame 228
+01:45.789  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:45.789  render           | Rendering frame 229
+01:45.789  render           | Start rendering: Scene, ViewLayer
+01:45.789  render           | Engine: EEVEE
+01:45.793  render           | Fra: 229 | Rendering 1 / 24 samples
+01:46.184  render           | Fra: 229 | Rendering 24 / 24 samples
+01:46.246  render           | Video append frame 229
+01:46.246  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:46.246  render           | Rendering frame 230
+01:46.246  render           | Start rendering: Scene, ViewLayer
+01:46.246  render           | Engine: EEVEE
+01:46.250  render           | Fra: 230 | Rendering 1 / 24 samples
+01:46.640  render           | Fra: 230 | Rendering 24 / 24 samples
+01:46.701  render           | Video append frame 230
+01:46.701  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:46.701  render           | Rendering frame 231
+01:46.701  render           | Start rendering: Scene, ViewLayer
+01:46.701  render           | Engine: EEVEE
+01:46.705  render           | Fra: 231 | Rendering 1 / 24 samples
+01:47.098  render           | Fra: 231 | Rendering 24 / 24 samples
+01:47.158  render           | Video append frame 231
+01:47.158  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:47.158  render           | Rendering frame 232
+01:47.158  render           | Start rendering: Scene, ViewLayer
+01:47.158  render           | Engine: EEVEE
+01:47.162  render           | Fra: 232 | Rendering 1 / 24 samples
+01:47.555  render           | Fra: 232 | Rendering 24 / 24 samples
+01:47.614  render           | Video append frame 232
+01:47.614  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:47.614  render           | Rendering frame 233
+01:47.614  render           | Start rendering: Scene, ViewLayer
+01:47.614  render           | Engine: EEVEE
+01:47.618  render           | Fra: 233 | Rendering 1 / 24 samples
+01:48.009  render           | Fra: 233 | Rendering 24 / 24 samples
+01:48.069  render           | Video append frame 233
+01:48.069  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:48.069  render           | Rendering frame 234
+01:48.069  render           | Start rendering: Scene, ViewLayer
+01:48.069  render           | Engine: EEVEE
+01:48.073  render           | Fra: 234 | Rendering 1 / 24 samples
+01:48.463  render           | Fra: 234 | Rendering 24 / 24 samples
+01:48.526  render           | Video append frame 234
+01:48.526  render           | Time: 00:00.45 (Saving: 00:00.01)
+01:48.526  render           | Rendering frame 235
+01:48.526  render           | Start rendering: Scene, ViewLayer
+01:48.526  render           | Engine: EEVEE
+01:48.530  render           | Fra: 235 | Rendering 1 / 24 samples
+01:48.922  render           | Fra: 235 | Rendering 24 / 24 samples
+01:48.982  render           | Video append frame 235
+01:48.982  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:48.982  render           | Rendering frame 236
+01:48.982  render           | Start rendering: Scene, ViewLayer
+01:48.982  render           | Engine: EEVEE
+01:48.986  render           | Fra: 236 | Rendering 1 / 24 samples
+01:49.377  render           | Fra: 236 | Rendering 24 / 24 samples
+01:49.437  render           | Video append frame 236
+01:49.437  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:49.437  render           | Rendering frame 237
+01:49.437  render           | Start rendering: Scene, ViewLayer
+01:49.437  render           | Engine: EEVEE
+01:49.441  render           | Fra: 237 | Rendering 1 / 24 samples
+01:49.834  render           | Fra: 237 | Rendering 24 / 24 samples
+01:49.894  render           | Video append frame 237
+01:49.895  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:49.895  render           | Rendering frame 238
+01:49.895  render           | Start rendering: Scene, ViewLayer
+01:49.895  render           | Engine: EEVEE
+01:49.899  render           | Fra: 238 | Rendering 1 / 24 samples
+01:50.292  render           | Fra: 238 | Rendering 24 / 24 samples
+01:50.353  render           | Video append frame 238
+01:50.353  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:50.353  render           | Rendering frame 239
+01:50.353  render           | Start rendering: Scene, ViewLayer
+01:50.353  render           | Engine: EEVEE
+01:50.357  render           | Fra: 239 | Rendering 1 / 24 samples
+01:50.750  render           | Fra: 239 | Rendering 24 / 24 samples
+01:50.810  render           | Video append frame 239
+01:50.810  render           | Time: 00:00.45 (Saving: 00:00.00)
+01:50.810  render           | Rendering frame 240
+01:50.810  render           | Start rendering: Scene, ViewLayer
+01:50.810  render           | Engine: EEVEE
+01:50.814  render           | Fra: 240 | Rendering 1 / 24 samples
+01:51.206  render           | Fra: 240 | Rendering 24 / 24 samples
+01:51.267  render           | Video append frame 240
+01:51.267  render           | Time: 00:00.45 (Saving: 00:00.00)
+
+Blender quit

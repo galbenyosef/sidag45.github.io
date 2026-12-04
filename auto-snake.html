@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Auto Snake</title>
+<style>
+body { font-family: sans-serif; margin: 16px; }
+#container {
+  width: 400px;
+  height: 400px;
+  position: relative;
+  background: yellow;
+}
+.seg {
+  width: 20px;
+  height: 20px;
+  position: absolute;
+  background-color: red;
+  box-sizing: border-box;
+  border: 1px solid #900;
+}
+.head { background-color: #b00000; }
+.food { background-color: green; border-color: darkgreen; }
+</style>
+</head>
+<body>
+
+<p><button onclick="myMove()">Click Me</button></p>
+
+<div id="container"></div>
+
+<script>
+const SIZE = 20, COLS = 20, ROWS = 20, STEP_MS = 80;
+const DIRS = [[1,0],[-1,0],[0,1],[0,-1]];
+const container = document.getElementById("container");
+let id = null, last = 0, snake, food, cells = [];
+
+const key = (x, y) => x + "," + y;
+const inside = (x, y) => x >= 0 && y >= 0 && x < COLS && y < ROWS;
+
+function myMove() {
+  cancelAnimationFrame(id);
+  reset();
+  id = requestAnimationFrame(loop);
+}
+
+function reset() {
+  snake = [{x:2,y:0},{x:1,y:0},{x:0,y:0}];
+  spawnFood();
+  draw();
+}
+
+function loop(t) {
+  if (t - last >= STEP_MS) {
+    last = t;
+    step();
+  }
+  id = requestAnimationFrame(loop);
+}
+
+function spawnFood() {
+  const taken = new Set(snake.map(s => key(s.x, s.y)));
+  const free = [];
+  for (let x = 0; x < COLS; x++)
+    for (let y = 0; y < ROWS; y++)
+      if (!taken.has(key(x, y))) free.push({x, y});
+  food = free.length ? free[Math.floor(Math.random() * free.length)] : null;
+}
+
+// Shortest path to food (BFS); fallback: move toward the most open space
+function nextMove() {
+  const head = snake[0];
+  const blocked = new Set(snake.slice(0, -1).map(s => key(s.x, s.y)));
+
+  if (food) {
+    const seen = new Set([key(head.x, head.y)]);
+    const queue = [];
+    for (const d of DIRS) {
+      const x = head.x + d[0], y = head.y + d[1];
+      if (inside(x, y) && !blocked.has(key(x, y))) {
+        seen.add(key(x, y));
+        queue.push({x, y, first: d});
+      }
+    }
+    while (queue.length) {
+      const c = queue.shift();
+      if (c.x === food.x && c.y === food.y) return c.first;
+      for (const d of DIRS) {
+        const x = c.x + d[0], y = c.y + d[1];
+        if (inside(x, y) && !blocked.has(key(x, y)) && !seen.has(key(x, y))) {
+          seen.add(key(x, y));
+          queue.push({x, y, first: c.first});
+        }
+      }
+    }
+  }
+
+  let best = null, bestArea = -1;
+  for (const d of DIRS) {
+    const x = head.x + d[0], y = head.y + d[1];
+    if (!inside(x, y) || blocked.has(key(x, y))) continue;
+    const area = floodArea(x, y, blocked);
+    if (area > bestArea) { bestArea = area; best = d; }
+  }
+  return best;
+}
+
+function floodArea(sx, sy, blocked) {
+  const seen = new Set([key(sx, sy)]);
+  const stack = [[sx, sy]];
+  while (stack.length) {
+    const [cx, cy] = stack.pop();
+    for (const d of DIRS) {
+      const x = cx + d[0], y = cy + d[1];
+      if (inside(x, y) && !blocked.has(key(x, y)) && !seen.has(key(x, y))) {
+        seen.add(key(x, y));
+        stack.push([x, y]);
+      }
+    }
+  }
+  return seen.size;
+}
+
+function step() {
+  const move = nextMove();
+  if (!move || !food) { reset(); return; }  // stuck or board full: restart
+
+  const head = { x: snake[0].x + move[0], y: snake[0].y + move[1] };
+  snake.unshift(head);
+  if (head.x === food.x && head.y === food.y) {
+    spawnFood();          // grow
+  } else {
+    snake.pop();
+  }
+  draw();
+}
+
+function draw() {
+  const needed = snake.length + (food ? 1 : 0);
+  while (cells.length < needed) {
+    const el = document.createElement("div");
+    el.className = "seg";
+    container.appendChild(el);
+    cells.push(el);
+  }
+  while (cells.length > needed) container.removeChild(cells.pop());
+
+  snake.forEach((s, i) => {
+    const el = cells[i];
+    el.className = i === 0 ? "seg head" : "seg";
+    el.style.left = s.x * SIZE + "px";
+    el.style.top = s.y * SIZE + "px";
+  });
+  if (food) {
+    const el = cells[snake.length];
+    el.className = "seg food";
+    el.style.left = food.x * SIZE + "px";
+    el.style.top = food.y * SIZE + "px";
+  }
+}
+
+// Start automatically on load
+myMove();
+</script>
+
+</body>
+</html>
