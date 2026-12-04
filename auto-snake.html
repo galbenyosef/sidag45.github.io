@@ -26,7 +26,10 @@ body { font-family: sans-serif; margin: 16px; }
 </head>
 <body>
 
-<p><button onclick="myMove()">Click Me</button></p>
+<p>
+  <button onclick="myMove()">Restart</button>
+  <button id="pauseBtn" onclick="togglePause()">Pause</button>
+</p>
 
 <div id="container"></div>
 
@@ -39,10 +42,26 @@ let id = null, last = 0, snake, food, cells = [];
 const key = (x, y) => x + "," + y;
 const inside = (x, y) => x >= 0 && y >= 0 && x < COLS && y < ROWS;
 
+let paused = false;
+const pauseBtn = document.getElementById("pauseBtn");
+
 function myMove() {
   cancelAnimationFrame(id);
+  paused = false;
+  pauseBtn.textContent = "Pause";
   reset();
   id = requestAnimationFrame(loop);
+}
+
+function togglePause() {
+  paused = !paused;
+  pauseBtn.textContent = paused ? "Resume" : "Pause";
+  if (paused) {
+    cancelAnimationFrame(id);
+  } else {
+    last = 0;
+    id = requestAnimationFrame(loop);
+  }
 }
 
 function reset() {
